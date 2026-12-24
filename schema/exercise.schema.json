@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Lounes-213/open-musculation-dataset/blob/main/schema/exercise.schema.json",
+  "title": "Musculation Exercise",
+  "description": "Strict schema for an open-source bodybuilding / strength-training exercise entry.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "exercise_type",
+    "equipment",
+    "difficulty",
+    "muscles",
+    "description",
+    "instructions",
+    "media"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Kebab-case unique identifier matching the folder name (e.g., 'barbell-bench-press')."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100,
+      "description": "Official exercise name in English."
+    },
+    "exercise_type": {
+      "type": "string",
+      "enum": ["compound", "isolation", "isometric", "plyometric", "cardio"],
+      "description": "Biomechanics / movement classification."
+    },
+    "equipment": {
+      "type": "string",
+      "enum": [
+        "barbell",
+        "dumbbell",
+        "kettlebell",
+        "cable",
+        "machine",
+        "smith-machine",
+        "bodyweight",
+        "resistance-band",
+        "ez-bar",
+        "other"
+      ],
+      "description": "Primary equipment required."
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["beginner", "intermediate", "advanced"],
+      "description": "Recommended experience level."
+    },
+    "force": {
+      "type": "string",
+      "enum": ["push", "pull", "static"],
+      "description": "Primary force direction."
+    },
+    "muscles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary", "secondary"],
+      "properties": {
+        "primary": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["group", "part"],
+            "properties": {
+              "group": {
+                "type": "string",
+                "enum": [
+                  "chest",
+                  "back",
+                  "shoulders",
+                  "biceps",
+                  "triceps",
+                  "forearms",
+                  "abs",
+                  "quadriceps",
+                  "hamstrings",
+                  "glutes",
+                  "calves",
+                  "adductors",
+                  "abductors",
+                  "traps",
+                  "lower-back"
+                ],
+                "description": "Main muscle group."
+              },
+              "part": {
+                "type": "string",
+                "minLength": 2,
+                "description": "Specific region or head of the muscle (e.g., 'middle-chest / sternocostal head', 'long head', 'lateral head')."
+              }
+            }
+          }
+        },
+        "secondary": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["group", "part"],
+            "properties": {
+              "group": {
+                "type": "string",
+                "enum": [
+                  "chest",
+                  "back",
+                  "shoulders",
+                  "biceps",
+                  "triceps",
+                  "forearms",
+                  "abs",
+                  "quadriceps",
+                  "hamstrings",
+                  "glutes",
+                  "calves",
+                  "adductors",
+                  "abductors",
+                  "traps",
+                  "lower-back"
+                ]
+              },
+              "part": {
+                "type": "string",
+                "minLength": 2
+              }
+            }
+          }
+        }
+      }
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 1000,
+      "description": "Clear overview of what the exercise is and what it targets."
+    },
+    "instructions": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "string",
+        "minLength": 5
+      },
+      "description": "Ordered step-by-step execution instructions."
+    },
+    "tips": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 5
+      },
+      "description": "Optional form cues, breathing tips, or common mistakes to avoid."
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start_image", "end_image", "animation"],
+      "properties": {
+        "start_image": {
+          "type": "string",
+          "pattern": "^media/start\\.(png|jpg|jpeg|webp)$",
+          "description": "Relative path to the starting position image (e.g., 'media/start.jpg')."
+        },
+        "end_image": {
+          "type": "string",
+          "pattern": "^media/end\\.(png|jpg|jpeg|webp)$",
+          "description": "Relative path to the ending/peak contraction position image (e.g., 'media/end.jpg')."
+        },
+        "animation": {
+          "type": "string",
+          "pattern": "^media/animation\\.(gif|webp)$",
+          "description": "Relative path to the animated exercise GIF (e.g., 'media/animation.gif')."
+        }
+      }
+    }
+  }
+}

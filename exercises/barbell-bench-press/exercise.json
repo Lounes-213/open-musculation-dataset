@@ -1,0 +1,44 @@
+{
+  "id": "barbell-bench-press",
+  "name": "Barbell Bench Press",
+  "exercise_type": "compound",
+  "equipment": "barbell",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "middle chest (pectoralis major - sternocostal head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "triceps",
+        "part": "lateral and medial heads"
+      }
+    ]
+  },
+  "description": "A foundational compound upper-body pressing exercise performed lying flat on a bench, primarily targeting the middle chest while recruiting the front deltoids and triceps.",
+  "instructions": [
+    "Lie flat on a bench with your eyes directly under the barbell and feet planted firmly on the floor.",
+    "Retract your shoulder blades into the bench and maintain a slight natural arch in your lower back.",
+    "Grip the bar slightly wider than shoulder-width apart with wrists straight, then unrack and hold it directly above your chest (start position).",
+    "Inhale and lower the barbell under control to your mid-chest / nipple line, keeping your elbows tucked at roughly a 45-degree angle (end position).",
+    "Pause briefly at the chest without bouncing, then exhale and press the bar back up to full arm extension."
+  ],
+  "tips": [
+    "Keep your glutes and upper back glued to the bench throughout the lift.",
+    "Avoid flaring your elbows out to 90 degrees to protect your shoulder joints.",
+    "Use a spotter or safety pins when lifting heavy weights."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg",
+    "animation": "media/animation.gif"
+  }
+}

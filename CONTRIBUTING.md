@@ -1,0 +1,44 @@
+# Contributing to Open Musculation Dataset
+
+Thank you for helping grow this open-source exercise dataset! To keep the dataset consistent and reliable, **every submission must follow the exact structure and schema below**. All Pull Requests are validated automatically and require maintainer approval before merging.
+
+## 1. Folder & Naming Rules
+
+- Create a new folder under `exercises/<id>/` using **kebab-case** (lowercase letters, numbers, and hyphens only), e.g., `exercises/incline-dumbbell-press/`.
+- The folder name **must** match the `"id"` field inside `exercise.json`.
+
+## 2. Required Media Files
+
+Inside `exercises/<id>/media/`, include:
+1. `start.jpg` (or `.png` / `.webp`) — Starting position image.
+2. `end.jpg` (or `.png` / `.webp`) — Ending / peak contraction position image.
+3. `animation.gif` (or `.webp`) — Smooth animated loop of the full movement.
+
+**Visual Style Guidelines:**
+- Clean, plain/white background when possible.
+- Target muscles clearly visible (ideally highlighted like the reference examples).
+- Only submit media you created, own, or that is explicitly licensed for open-source redistribution.
+
+## 3. Required `exercise.json` Template
+
+Copy `exercises/barbell-bench-press/exercise.json` as your starting template.
+
+### Allowed Values
+- **`exercise_type`**: `compound`, `isolation`, `isometric`, `plyometric`, `cardio`
+- **`equipment`**: `barbell`, `dumbbell`, `kettlebell`, `cable`, `machine`, `smith-machine`, `bodyweight`, `resistance-band`, `ez-bar`, `other`
+- **`difficulty`**: `beginner`, `intermediate`, `advanced`
+- **`force`**: `push`, `pull`, `static`
+- **`muscles.*.group`**: `chest`, `back`, `shoulders`, `biceps`, `triceps`, `forearms`, `abs`, `quadriceps`, `hamstrings`, `glutes`, `calves`, `adductors`, `abductors`, `traps`, `lower-back`
+- **`muscles.*.part`**: Specific region/head (e.g., `"upper chest (clavicular head)"`, `"long head"`, `"brachialis"`).
+
+## 4. Validate & Submit a Pull Request
+
+1. Fork this repository and create a new branch: `git checkout -b add/<exercise-id>`
+2. Add your `exercises/<id>/` folder and files.
+3. Run the validator locally:
+   ```bash
+   pip install jsonschema
+   python scripts/validate.py
+   ```
+4. Commit, push to your fork, and open a **Pull Request** against `main`.
+5. Wait for the CI check to pass and for the maintainer to review and approve your PR.

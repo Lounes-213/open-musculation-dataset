@@ -1,0 +1,36 @@
+name: Request or Propose a New Exercise
+description: Suggest a new bodybuilding exercise to add to the dataset.
+title: "[New Exercise]: "
+labels: ["enhancement", "new-exercise"]
+body:
+  - type: input
+    id: exercise-name
+    attributes:
+      label: Exercise Name
+      placeholder: "e.g. Incline Dumbbell Press"
+    validations:
+      required: true
+  - type: dropdown
+    id: exercise-type
+    attributes:
+      label: Exercise Type
+      options:
+        - compound
+        - isolation
+        - isometric
+        - plyometric
+        - cardio
+    validations:
+      required: true
+  - type: input
+    id: primary-muscle
+    attributes:
+      label: Primary Muscle & Specific Part
+      placeholder: "e.g. chest — upper chest (clavicular head)"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Description / Instructions / Notes
+      placeholder: "Any extra details or references."

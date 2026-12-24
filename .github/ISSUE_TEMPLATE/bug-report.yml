@@ -1,0 +1,19 @@
+name: Report Data or Media Issue
+description: Report incorrect muscle targeting, typo, or broken media in an exercise.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: exercise-id
+    attributes:
+      label: Exercise ID
+      placeholder: "e.g. barbell-bench-press"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong?
+      placeholder: "Describe the mistake in muscle part, instructions, or media."
+    validations:
+      required: true
