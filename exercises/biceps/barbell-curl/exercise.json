@@ -1,0 +1,40 @@
+{
+  "id": "barbell-curl",
+  "name": "Barbell Curl",
+  "exercise_type": "isolation",
+  "equipment": "barbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short and long heads)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A classic isolation arm exercise using a straight barbell to build strength and mass in the biceps brachii, with secondary engagement of the forearms.",
+  "instructions": [
+    "Stand upright with feet shoulder-width apart, holding a barbell with an underhand (supinated) grip at shoulder width.",
+    "Let the bar hang at arm's length in front of your thighs with your elbows tucked close to your sides (start position).",
+    "Keeping your upper arms stationary and core braced, exhale and curl the barbell upward toward your shoulders by flexing your elbows.",
+    "Squeeze your biceps hard at the top of the movement for a brief pause (end position).",
+    "Inhale and lower the barbell slowly under control back to full arm extension without swinging your torso."
+  ],
+  "tips": [
+    "Keep your elbows pinned to your sides; avoid swinging your lower back to lift the weight.",
+    "Maintain neutral wrists throughout the curl to prevent wrist strain.",
+    "Lower the bar all the way down under control for a full range of motion."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png",
+    "animation": "media/animation.gif"
+  }
+}
