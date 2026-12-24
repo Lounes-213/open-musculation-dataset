@@ -18,8 +18,9 @@ Inside `exercises/<muscle-group>/<id>/media/`, include:
 2. `end.jpg` (or `.png` / `.webp`) — Ending / peak contraction position image.
 
 **Visual Style Guidelines:**
-- Clean, plain/white background when possible.
-- Target muscles clearly visible (ideally highlighted like the reference examples).
+- Use the **exact same anatomical character** across `start` and `end` images (see [`docs/character-reference.jpg`](docs/character-reference.jpg)).
+- Clean, pure white (`#FFFFFF`) background.
+- Target muscles clearly highlighted in orange-red while other muscles remain greyscale.
 - Only submit media you created, own, or that is explicitly licensed for open-source redistribution.
 
 ## 3. Required `exercise.json` Template
