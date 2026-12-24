@@ -163,7 +163,7 @@
     "media": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["start_image", "end_image", "animation"],
+      "required": ["start_image", "end_image"],
       "properties": {
         "start_image": {
           "type": "string",
@@ -174,11 +174,6 @@
           "type": "string",
           "pattern": "^media/end\\.(png|jpg|jpeg|webp)$",
           "description": "Relative path to the ending/peak contraction position image (e.g., 'media/end.jpg')."
-        },
-        "animation": {
-          "type": "string",
-          "pattern": "^media/animation\\.(gif|webp)$",
-          "description": "Relative path to the animated exercise GIF (e.g., 'media/animation.gif')."
         }
       }
     }

@@ -91,7 +91,7 @@ def main() -> int:
             seen_ids.add(ex_id)
 
             media = data["media"]
-            for key in ("start_image", "end_image", "animation"):
+            for key in ("start_image", "end_image"):
                 rel_path = media[key]
                 file_path = ex_dir / rel_path
                 if not file_path.is_file():

@@ -16,7 +16,6 @@ Thank you for helping grow this open-source exercise dataset! To keep the datase
 Inside `exercises/<muscle-group>/<id>/media/`, include:
 1. `start.jpg` (or `.png` / `.webp`) — Starting position image.
 2. `end.jpg` (or `.png` / `.webp`) — Ending / peak contraction position image.
-3. `animation.gif` (or `.webp`) — Smooth animated loop of the full movement.
 
 **Visual Style Guidelines:**
 - Clean, plain/white background when possible.

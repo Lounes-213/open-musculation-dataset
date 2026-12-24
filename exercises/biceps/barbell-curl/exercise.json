@@ -34,7 +34,6 @@
   ],
   "media": {
     "start_image": "media/start.png",
-    "end_image": "media/end.png",
-    "animation": "media/animation.gif"
+    "end_image": "media/end.png"
   }
 }

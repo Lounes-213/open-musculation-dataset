@@ -5,6 +5,9 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Local raw GIF inbox
+gifs/
+
 # Python
 __pycache__/
 *.pyc

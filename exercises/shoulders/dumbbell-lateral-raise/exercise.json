@@ -1,0 +1,43 @@
+{
+  "id": "dumbbell-lateral-raise",
+  "name": "Dumbbell Lateral Raise",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "shoulders",
+        "part": "lateral deltoid (side delt)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "upper trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      }
+    ]
+  },
+  "description": "An isolation shoulder exercise using dumbbells to directly target the lateral (side) deltoid, building shoulder width and cap definition.",
+  "instructions": [
+    "Stand upright with feet shoulder-width apart, holding a dumbbell in each hand at your sides with palms facing inward and a slight bend in your elbows (start position).",
+    "Brace your core and keep your torso still without leaning or swinging.",
+    "Exhale and raise both arms out to the sides until your elbows and hands reach shoulder height, keeping your pinkies slightly higher or level with your thumbs (end position).",
+    "Pause briefly at the top to feel the contraction in your side delts.",
+    "Inhale and lower the dumbbells slowly under control back to your sides."
+  ],
+  "tips": [
+    "Use a light-to-moderate weight so you do not swing your hips or shrug your traps.",
+    "Lead the movement with your elbows rather than your wrists.",
+    "Stop at shoulder height to keep tension on the lateral deltoid and protect the shoulder joint."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

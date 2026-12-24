@@ -38,7 +38,6 @@
   ],
   "media": {
     "start_image": "media/start.jpg",
-    "end_image": "media/end.jpg",
-    "animation": "media/animation.gif"
+    "end_image": "media/end.jpg"
   }
 }

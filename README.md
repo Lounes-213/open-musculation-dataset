@@ -1,6 +1,6 @@
 # Open Musculation Dataset
 
-An open-source, community-maintained dataset of bodybuilding and strength-training exercises with **start/end position images**, **animated GIFs**, **muscle & specific muscle-part targeting**, **exercise type**, **descriptions**, and **step-by-step instructions**.
+An open-source, community-maintained dataset of bodybuilding and strength-training exercises with **start/end position images**, **muscle & specific muscle-part targeting**, **exercise type**, **descriptions**, and **step-by-step instructions**.
 
 ## Dataset Structure
 
@@ -13,8 +13,7 @@ exercises/
 │       ├── exercise.json
 │       └── media/
 │           ├── start.jpg       # Starting position image
-│           ├── end.jpg         # Ending / peak position image
-│           └── animation.gif   # Animated exercise loop
+│           └── end.jpg         # Ending / peak position image
 ├── back/
 ├── shoulders/
 └── ...
@@ -60,8 +59,7 @@ Every exercise strictly follows [`schema/exercise.schema.json`](schema/exercise.
   ],
   "media": {
     "start_image": "media/start.jpg",
-    "end_image": "media/end.jpg",
-    "animation": "media/animation.gif"
+    "end_image": "media/end.jpg"
   }
 }
 ```
