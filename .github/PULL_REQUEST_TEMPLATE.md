@@ -8,7 +8,7 @@ Thank you for contributing to **Open Musculation Dataset**! All submissions are 
 - **Primary Muscle & Part**: `e.g. chest (middle-chest / sternocostal head)`
 
 ### Requirements (must all be checked)
-- [ ] Folder created under `exercises/<id>/` using `kebab-case`.
+- [ ] Folder created under `exercises/<muscle-group>/<id>/` using `kebab-case`, matching `muscles.primary[0].group`.
 - [ ] `exercise.json` follows `schema/exercise.schema.json` strictly.
 - [ ] `media/start.<ext>` (start position image) is included and matches the visual style (clean background, highlighted target muscles).
 - [ ] `media/end.<ext>` (end/peak contraction position image) is included and matches the visual style.

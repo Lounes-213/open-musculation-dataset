@@ -4,16 +4,20 @@ An open-source, community-maintained dataset of bodybuilding and strength-traini
 
 ## Dataset Structure
 
-Each exercise lives in its own folder under `exercises/<exercise-id>/`:
+Exercises are organized by **primary muscle group** under `exercises/<muscle-group>/<exercise-id>/`:
 
 ```text
 exercises/
-└── barbell-bench-press/
-    ├── exercise.json
-    └── media/
-        ├── start.jpg       # Starting position image
-        ├── end.jpg         # Ending / peak position image
-        └── animation.gif   # Animated exercise loop
+├── chest/
+│   └── barbell-bench-press/
+│       ├── exercise.json
+│       └── media/
+│           ├── start.jpg       # Starting position image
+│           ├── end.jpg         # Ending / peak position image
+│           └── animation.gif   # Animated exercise loop
+├── back/
+├── shoulders/
+└── ...
 ```
 
 ## Example Entry (`exercise.json`)

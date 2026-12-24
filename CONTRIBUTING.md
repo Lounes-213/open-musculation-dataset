@@ -4,12 +4,16 @@ Thank you for helping grow this open-source exercise dataset! To keep the datase
 
 ## 1. Folder & Naming Rules
 
-- Create a new folder under `exercises/<id>/` using **kebab-case** (lowercase letters, numbers, and hyphens only), e.g., `exercises/incline-dumbbell-press/`.
-- The folder name **must** match the `"id"` field inside `exercise.json`.
+- Place your exercise inside its **primary muscle group** folder: `exercises/<muscle-group>/<id>/` using **kebab-case**, e.g.:
+  - `exercises/chest/incline-dumbbell-press/`
+  - `exercises/back/barbell-bent-over-row/`
+  - `exercises/biceps/incline-dumbbell-curl/`
+- `<muscle-group>` **must** match the first `"group"` in `muscles.primary`.
+- `<id>` **must** match the `"id"` field inside `exercise.json`.
 
 ## 2. Required Media Files
 
-Inside `exercises/<id>/media/`, include:
+Inside `exercises/<muscle-group>/<id>/media/`, include:
 1. `start.jpg` (or `.png` / `.webp`) — Starting position image.
 2. `end.jpg` (or `.png` / `.webp`) — Ending / peak contraction position image.
 3. `animation.gif` (or `.webp`) — Smooth animated loop of the full movement.
@@ -21,7 +25,7 @@ Inside `exercises/<id>/media/`, include:
 
 ## 3. Required `exercise.json` Template
 
-Copy `exercises/barbell-bench-press/exercise.json` as your starting template.
+Copy `exercises/chest/barbell-bench-press/exercise.json` as your starting template.
 
 ### Allowed Values
 - **`exercise_type`**: `compound`, `isolation`, `isometric`, `plyometric`, `cardio`
@@ -34,7 +38,7 @@ Copy `exercises/barbell-bench-press/exercise.json` as your starting template.
 ## 4. Validate & Submit a Pull Request
 
 1. Fork this repository and create a new branch: `git checkout -b add/<exercise-id>`
-2. Add your `exercises/<id>/` folder and files.
+2. Add your `exercises/<muscle-group>/<id>/` folder and files.
 3. Run the validator locally:
    ```bash
    pip install jsonschema
