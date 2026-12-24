@@ -1,0 +1,39 @@
+{
+  "id": "cable-triceps-pushdown",
+  "name": "Cable Triceps Pushdown",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral, long, and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "An isolation arm exercise performed on a high cable pulley with a straight or angled bar, keeping constant tension on the triceps throughout the full range of motion.",
+  "instructions": [
+    "Attach a straight or angled bar to a high cable pulley and grip it with an overhand (pronated) grip at shoulder width.",
+    "Stand upright with a slight forward lean, elbows pinned to your sides and bent at roughly 90 degrees (start position).",
+    "Keeping your upper arms completely stationary, exhale and press the bar downward until your arms are fully extended straight (end position).",
+    "Pause briefly at the bottom and squeeze your triceps hard.",
+    "Inhale and return the bar slowly under control back to the 90-degree starting position."
+  ],
+  "tips": [
+    "Keep your elbows glued to your sides; do not let them drift forward or flare out.",
+    "Avoid leaning your body weight onto the bar to push it down.",
+    "Keep your wrists straight and neutral throughout the movement."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

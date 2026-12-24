@@ -1,0 +1,47 @@
+{
+  "id": "barbell-squat",
+  "name": "Barbell Back Squat",
+  "exercise_type": "compound",
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "quadriceps",
+        "part": "vastus lateralis, rectus femoris, and vastus medialis"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "glutes",
+        "part": "gluteus maximus"
+      },
+      {
+        "group": "hamstrings",
+        "part": "biceps femoris and semitendinosus"
+      },
+      {
+        "group": "lower-back",
+        "part": "erector spinae"
+      }
+    ]
+  },
+  "description": "The king of lower-body compound exercises, performed with a barbell across the upper back to build strength and size in the quadriceps, glutes, and core.",
+  "instructions": [
+    "Position the barbell across your upper traps (high-bar) with your hands gripping the bar just outside shoulder width and feet shoulder-width apart, toes slightly turned out (start position).",
+    "Take a deep breath, brace your core hard, and keep your chest upright.",
+    "Initiate the descent by bending at the hips and knees simultaneously, tracking your knees in line with your toes.",
+    "Lower under control until your thighs are at least parallel to the floor (end position).",
+    "Drive through your mid-foot and heels, exhaling as you extend your knees and hips back to the standing position."
+  ],
+  "tips": [
+    "Keep your heels flat on the floor throughout the entire lift.",
+    "Maintain a neutral spine—avoid rounding your lower back at the bottom.",
+    "Use safety pins or a power rack when squatting heavy weights."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}
