@@ -1,0 +1,43 @@
+{
+  "id": "bench-dips",
+  "name": "Bench Dips",
+  "exercise_type": "compound",
+  "equipment": "bodyweight",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral, long, and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "chest",
+        "part": "pectoralis major (lower chest)"
+      }
+    ]
+  },
+  "description": "An accessible bodyweight pressing exercise performed with hands placed on the edge of a flat bench behind you. It primarily targets the triceps while also recruiting the front deltoids and lower chest, and can be easily scaled by bending or straightening the knees.",
+  "instructions": [
+    "Sit on the edge of a flat bench and grip the front edge with your hands next to your hips, fingers pointing forward.",
+    "Slide your glutes off the bench with knees bent and feet planted on the floor (or legs extended for more difficulty), keeping your arms straight supporting your body (start position).",
+    "Inhale and slowly lower your hips straight down close to the bench by bending your elbows backward until they reach roughly 90 degrees (end position).",
+    "Pause briefly at the bottom without letting your shoulders shrug toward your ears.",
+    "Exhale and press firmly through your palms to drive your body back up to full arm extension."
+  ],
+  "tips": [
+    "Keep your back close to the bench as you lower and lift—drifting far forward increases shoulder joint stress.",
+    "Stop at roughly 90 degrees of elbow bend to protect the front of your shoulders.",
+    "Keep your elbows pointing straight back behind you rather than flaring out wide."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "close-grip-lat-pulldown",
+  "name": "Close-Grip Lat Pulldown",
+  "exercise_type": "compound",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi (lower and mid lats)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii and brachialis"
+      },
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound vertical pulling exercise performed on a high cable pulley with a close-grip V-bar (neutral grip). Keeping the hands close together and elbows tucked promotes a deep lat stretch at the top and strong engagement of the lower lats and brachialis.",
+  "instructions": [
+    "Attach a close-grip V-handle to a high cable pulley and adjust the thigh pad so your legs are locked securely underneath.",
+    "Grip the handle with palms facing each other (neutral grip), sit tall with a slight lean back, and extend your arms fully overhead (start position).",
+    "Exhale and pull the handle down toward your upper chest by driving your elbows straight down close to your sides (end position).",
+    "Pause briefly at the bottom and squeeze your lats hard.",
+    "Inhale and slowly allow the handle to rise back overhead until your arms are fully extended and your lats are stretched."
+  ],
+  "tips": [
+    "Keep your chest lifted and avoid rounding your upper back as you pull down.",
+    "Do not lean excessively backward or use momentum to yank the weight down.",
+    "Drive the pull through your elbows rather than gripping too tightly with your forearms."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

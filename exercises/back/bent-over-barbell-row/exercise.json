@@ -1,0 +1,55 @@
+{
+  "id": "bent-over-barbell-row",
+  "name": "Bent-Over Barbell Row",
+  "exercise_type": "compound",
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi and rhomboids (mid-back)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "lower-back",
+        "part": "erector spinae (isometric stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A foundational compound horizontal pulling exercise performed with a barbell while hinged forward at the hips. It builds overall back strength and thickness by targeting the lats, rhomboids, and trapezius while heavily engaging the posterior chain and core for stability.",
+  "instructions": [
+    "Stand with your feet shoulder-width apart and grip the barbell slightly wider than shoulder width with an overhand (pronated) grip.",
+    "Hinge forward at the hips with a slight bend in your knees until your torso is nearly parallel to the floor (about 30 to 45 degrees), keeping your spine neutral and arms hanging straight down (start position).",
+    "Brace your core, exhale, and pull the barbell up toward your lower chest/upper abdomen by driving your elbows back and squeezing your shoulder blades together (end position).",
+    "Pause briefly at the top contraction without using torso momentum.",
+    "Inhale and slowly lower the barbell back down to full arm extension under control."
+  ],
+  "tips": [
+    "Keep your back completely flat and your neck neutral throughout the entire set; never round your lower back.",
+    "Avoid jerking your torso upward to heave the weight—if you have to swing, reduce the load.",
+    "Keep the bar path close to your thighs and shins as you pull and lower it."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

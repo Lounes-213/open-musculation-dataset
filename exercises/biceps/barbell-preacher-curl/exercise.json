@@ -1,0 +1,39 @@
+{
+  "id": "barbell-preacher-curl",
+  "name": "Barbell Preacher Curl",
+  "exercise_type": "isolation",
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head emphasis)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A seated arm isolation exercise performed with a barbell resting on a preacher bench. Anchoring the upper arms against the angled pad prevents shoulder movement and body momentum, concentrating maximum tension on the lower and short head of the biceps.",
+  "instructions": [
+    "Adjust the seat height of the preacher bench so your armpits rest comfortably over the top edge of the pad with your upper arms flat against it.",
+    "Grip the barbell with an underhand (supinated) grip at shoulder width and extend your arms down along the pad with a slight bend at the elbows (start position).",
+    "Exhale and curl the barbell upward toward your shoulders while keeping your triceps and elbows pressed firmly against the pad (end position).",
+    "Pause briefly at the top and squeeze your biceps hard.",
+    "Inhale and slowly lower the barbell back down under full control until your arms are nearly straight."
+  ],
+  "tips": [
+    "Never let your elbows violently lock out or bounce at the bottom, as this places heavy stress on the distal biceps tendon.",
+    "Keep your wrists straight and neutral rather than curling them inward excessively.",
+    "Use a moderate weight and focus on a slow, controlled lowering phase."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

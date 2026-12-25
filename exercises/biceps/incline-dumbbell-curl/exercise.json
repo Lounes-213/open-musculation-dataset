@@ -1,0 +1,39 @@
+{
+  "id": "incline-dumbbell-curl",
+  "name": "Incline Dumbbell Curl",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (long head emphasis)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A seated arm isolation exercise performed on an incline bench with dumbbells. Positioning the torso backward places the shoulders into extension, stretching the long head of the biceps for greater mechanical tension and strict isolation with minimal momentum.",
+  "instructions": [
+    "Set an adjustable bench to a 45-to-60-degree incline and sit firmly with your back and head resting against the pad, feet planted solidly on the floor.",
+    "Hold a dumbbell in each hand and let your arms hang straight down perpendicular to the floor with palms facing forward or slightly inward (start position).",
+    "Keeping your upper arms and elbows pinned back and stationary, exhale and curl both dumbbells upward toward your shoulders while supinating your palms (end position).",
+    "Pause briefly at the top and squeeze your biceps hard.",
+    "Inhale and slowly lower the dumbbells back down under full control until your arms are fully extended and stretched."
+  ],
+  "tips": [
+    "Keep your elbows pointing down toward the floor—avoid swinging them forward as you curl.",
+    "Use a slightly lighter weight than standing curls to maintain strict form and protect your shoulders.",
+    "Control the bottom stretch pause without letting your shoulders round forward off the bench."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

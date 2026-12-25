@@ -1,0 +1,39 @@
+{
+  "id": "pec-deck-machine",
+  "name": "Pec Deck Machine",
+  "exercise_type": "isolation",
+  "equipment": "machine",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "pectoralis major (sternocostal and inner chest)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      }
+    ]
+  },
+  "description": "A seated chest isolation exercise performed on a butterfly (pec deck) machine with bent-arm forearm pads. Pressing through the forearms rather than the hands minimizes arm involvement and keeps constant tension directly on the pectoral muscles from stretch to peak contraction.",
+  "instructions": [
+    "Adjust the seat height so your upper arms are roughly parallel to the floor when resting against the padded arms of the machine.",
+    "Sit firmly with your back and head against the backrest, feet flat on the floor, and place your forearms against the vertical pads while lightly gripping the handles (start position).",
+    "Exhale and squeeze your chest to bring both pads together smoothly in front of your torso (end position).",
+    "Pause briefly at the center and contract your pectorals hard without slamming the weight stack.",
+    "Inhale and slowly return the pads back to the wide starting position under full control."
+  ],
+  "tips": [
+    "Drive the movement through your elbows and forearms rather than pulling with your hands.",
+    "Keep your chest proud and shoulder blades pressed firmly into the backrest throughout the rep.",
+    "Avoid letting the pads swing past your torso line at the start to protect your shoulder joints."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

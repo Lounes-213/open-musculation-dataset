@@ -1,0 +1,51 @@
+{
+  "id": "lat-pulldown",
+  "name": "Lat Pulldown",
+  "exercise_type": "compound",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi (lats)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A foundational compound vertical pulling exercise performed on a high cable pulley machine with a wide bar. It primarily develops back width by targeting the latissimus dorsi while recruiting the biceps, rear deltoids, and middle/lower traps.",
+  "instructions": [
+    "Adjust the thigh pad so your knees sit snugly underneath to anchor your body in place.",
+    "Stand up to grip the wide bar with an overhand (pronated) grip wider than shoulder-width, then sit down with your chest up and arms fully extended overhead (start position).",
+    "Lean your torso back very slightly, depress your shoulder blades, and exhale as you pull the bar down toward your upper chest/collarbone by driving your elbows down and inward (end position).",
+    "Pause briefly at the bottom and squeeze your lats hard.",
+    "Inhale and slowly extend your arms back up under control until you feel a full stretch in your lats at the top."
+  ],
+  "tips": [
+    "Focus on pulling through your elbows rather than just curling the bar down with your biceps.",
+    "Avoid leaning far back or swinging your torso to move the weight.",
+    "Never pull the bar behind your neck; pulling to the upper chest is safer for your shoulders and more effective for the lats."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "chest-supported-dumbbell-row",
+  "name": "Chest-Supported Dumbbell Row",
+  "exercise_type": "compound",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi, rhomboids, and mid-back"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound horizontal pulling exercise performed lying chest-down on an incline bench with dumbbells. The bench support removes lower-back strain and momentum, allowing strict, focused targeting of the mid-back, lats, rhomboids, and rear deltoids.",
+  "instructions": [
+    "Set an adjustable bench to a 30-to-45-degree incline and lie face down with your chest pressed firmly against the pad and your toes planted on the floor for stability.",
+    "Hold a dumbbell in each hand and let your arms hang straight down to stretch your lats and upper back (start position).",
+    "Exhale and pull both dumbbells up toward your ribcage by driving your elbows back and squeezing your shoulder blades together hard (end position).",
+    "Pause briefly at the top while keeping your chest glued to the bench.",
+    "Inhale and slowly lower the dumbbells back down to full arm extension under control."
+  ],
+  "tips": [
+    "Keep your chest pressed against the pad throughout the entire rep; avoid lifting your torso to heave the weights.",
+    "Avoid shrugging your shoulders toward your ears as you pull—keep them depressed and focused on retraction.",
+    "Use a controlled lowering phase to get a deep stretch across your upper back and lats."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

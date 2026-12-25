@@ -1,0 +1,39 @@
+{
+  "id": "bayesian-cable-curl",
+  "name": "Bayesian Cable Curl",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (long head emphasis)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A unilateral arm isolation exercise performed facing away from a low cable pulley with a D-handle. Keeping the upper arm behind the torso places the long head of the biceps in a fully lengthened position under constant cable tension from start to finish.",
+  "instructions": [
+    "Attach a single D-handle to a low cable pulley and stand facing away from the machine in a staggered stance, stepping forward enough to create tension on the cable.",
+    "Hold the handle with an underhand (supinated) grip, brace your core, and let your working arm extend straight down and slightly behind your torso (start position).",
+    "Keeping your elbow fixed behind your body line, exhale and curl your hand forward and up toward your shoulder (end position).",
+    "Pause briefly at peak contraction and squeeze your bicep hard.",
+    "Inhale and slowly extend your arm back down behind your torso to a full stretch, then complete all reps before switching arms."
+  ],
+  "tips": [
+    "Keep your upper arm pinned behind your torso throughout the rep; do not let your elbow swing forward.",
+    "Stay tall with your chest up and core braced to avoid leaning forward or twisting.",
+    "Use a light-to-moderate weight and focus on a controlled stretch at the bottom of each rep."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

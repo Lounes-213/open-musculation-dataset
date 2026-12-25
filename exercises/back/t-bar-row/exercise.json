@@ -1,0 +1,55 @@
+{
+  "id": "t-bar-row",
+  "name": "T-Bar Row",
+  "exercise_type": "compound",
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi, rhomboids, and mid-back"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "lower-back",
+        "part": "erector spinae (isometric stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A heavy compound horizontal pulling exercise performed with a barbell anchored in a landmine pivot and a close-grip V-handle. It builds dense thickness across the middle back, lats, and rhomboids while requiring strong isometric engagement from the lower back and core.",
+  "instructions": [
+    "Straddle the landmine barbell with your feet shoulder-width apart and hook a close-grip V-handle underneath the bar just behind the weight plates.",
+    "Hinge forward at the hips with a flat back and slight bend in your knees, grip the handle with palms facing each other, and extend your arms straight down (start position).",
+    "Brace your core, exhale, and pull the bar up toward your lower chest/upper abdomen by driving your elbows back close to your sides and squeezing your shoulder blades together (end position).",
+    "Pause briefly at the top while keeping your torso angle steady.",
+    "Inhale and slowly lower the bar back down to full arm extension under control."
+  ],
+  "tips": [
+    "Use smaller weight plates (like 25 lb / 10 kg plates) so you can achieve a full range of motion without the plates hitting your chest early.",
+    "Keep your back completely flat and avoid rounding your lumbar spine or jerking upright with momentum.",
+    "Maintain a slight bend in your knees and push your hips back to anchor your posture throughout the set."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "seated-cable-row",
+  "name": "Seated Cable Row",
+  "exercise_type": "compound",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi and rhomboids (mid-back)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "lower-back",
+        "part": "erector spinae (stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A foundational compound horizontal pulling exercise performed on a low cable pulley machine with a close-grip V-handle. It builds overall back thickness by targeting the lats, rhomboids, and middle traps while recruiting the biceps and rear deltoids.",
+  "instructions": [
+    "Attach a close-grip V-handle to the low cable pulley, sit on the bench, and plant your feet firmly on the footplates with knees slightly bent.",
+    "Grip the handle with palms facing each other, sit tall with a neutral spine and chest lifted, and extend your arms straight forward to feel a controlled stretch in your back (start position).",
+    "Exhale and pull the handle toward your lower abdomen by driving your elbows straight back close to your ribs and squeezing your shoulder blades together (end position).",
+    "Pause briefly at the contraction while keeping your torso upright.",
+    "Inhale and slowly extend your arms forward back to the starting position under full control."
+  ],
+  "tips": [
+    "Avoid rocking back and forth with your lower back to generate momentum.",
+    "Lead the pull with your elbows and retract your shoulder blades at the end of every rep.",
+    "Keep your shoulders depressed away from your ears throughout the entire movement."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

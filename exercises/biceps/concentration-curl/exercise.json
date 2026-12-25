@@ -1,0 +1,39 @@
+{
+  "id": "concentration-curl",
+  "name": "Concentration Curl",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head and peak contraction)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A seated unilateral arm isolation exercise performed with the working elbow braced solidly against the inner thigh. Eliminating shoulder swing and torso momentum makes it ideal for achieving strict biceps isolation and a strong peak contraction.",
+  "instructions": [
+    "Sit on the edge of a flat bench with your legs spread wide and feet planted firmly on the floor.",
+    "Lean slightly forward, brace the back of your working upper arm against the inside of your thigh, rest your free hand on your opposite knee, and extend the dumbbell straight down toward the floor (start position).",
+    "Keeping your upper arm locked against your thigh, exhale and curl the dumbbell upward toward your shoulder while rotating your palm upward (end position).",
+    "Pause briefly at the top and squeeze your bicep as hard as possible.",
+    "Inhale and slowly lower the dumbbell back down under full control, then complete all reps before switching arms."
+  ],
+  "tips": [
+    "Keep your elbow glued to your inner thigh throughout the entire rep so you cannot swing the weight.",
+    "Use a slow, controlled tempo and emphasize the peak squeeze at the top of every repetition.",
+    "Avoid leaning back with your torso to finish the curl; lower the weight if form breaks down."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dumbbell-fly",
+  "name": "Dumbbell Fly",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "middle chest (pectoralis major - sternocostal head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head stabilizer)"
+      }
+    ]
+  },
+  "description": "An isolation chest exercise performed lying flat on a bench with dumbbells. By opening the arms in a wide arc with a fixed slight elbow bend, it creates a deep loaded stretch across the pectorals while minimizing triceps involvement.",
+  "instructions": [
+    "Lie flat on a bench with a dumbbell in each hand, feet planted firmly on the floor, and shoulder blades retracted into the bench.",
+    "Hold the dumbbells directly above your chest with palms facing each other (neutral grip) and a slight bend in your elbows (start position).",
+    "Inhale and slowly lower the dumbbells out to your sides in a wide arc until your upper arms are roughly level with your torso and you feel a deep stretch across your chest (end position).",
+    "Pause briefly at the bottom without letting your shoulders roll forward.",
+    "Exhale and squeeze your chest to bring the dumbbells back up along the same wide arc to the starting position."
+  ],
+  "tips": [
+    "Keep a slight, constant bend in your elbows throughout the entire movement; do not turn it into a bench press.",
+    "Avoid lowering the dumbbells too far below torso level to protect your shoulder joints and biceps tendons.",
+    "Use moderate weights and control the eccentric (lowering) phase for maximum chest stretch and tension."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

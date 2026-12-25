@@ -1,0 +1,39 @@
+{
+  "id": "dual-cable-cross-triceps-pushdown",
+  "name": "Dual Cable Cross Triceps Pushdown",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral and long heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A bilateral triceps isolation exercise performed with two crossed high cable pulleys and D-handles. Pushing downward and outward in line with the crossed cables maximizes triceps fiber alignment and creates a strong peak contraction with minimal elbow stress.",
+  "instructions": [
+    "Set both pulleys on a cable crossover station to the highest setting and attach D-handles.",
+    "Stand in the center facing the machine, grab the left handle with your right hand and the right handle with your left hand so the cables cross in front of you, and pin your elbows slightly out in front with arms bent (start position).",
+    "Keeping your upper arms stationary, exhale and extend both forearms downward and slightly outward away from your hips until your arms are fully straight (end position).",
+    "Pause briefly at full extension and squeeze your triceps hard.",
+    "Inhale and slowly bend your elbows back up under full control to the starting position."
+  ],
+  "tips": [
+    "Keep your upper arms fixed in place and let only your forearms pivot at the elbows.",
+    "Stand tall with your core braced and avoid leaning heavily into the cables.",
+    "Control the eccentric (upward) phase to keep constant tension across both triceps."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

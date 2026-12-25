@@ -1,0 +1,39 @@
+{
+  "id": "behind-the-back-cable-curl",
+  "name": "Behind-the-Back Cable Curl",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (long head emphasis)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A bilateral arm isolation exercise performed facing away from two low cable pulleys with D-handles. Keeping both upper arms behind the torso places the long head of the biceps in a deep stretched position under constant cable tension throughout the entire range of motion.",
+  "instructions": [
+    "Set both pulleys on a cable station to the lowest position and attach D-handles.",
+    "Stand centered facing away from the machine in a staggered stance, stepping forward enough to create cable tension, and hold both handles with an underhand (supinated) grip with your arms extended behind your torso (start position).",
+    "Keeping your elbows pinned behind your body line, exhale and curl both handles forward and upward toward your shoulders (end position).",
+    "Pause briefly at the top and squeeze your biceps hard.",
+    "Inhale and slowly extend both arms back down behind your torso to a full stretch under control."
+  ],
+  "tips": [
+    "Keep your upper arms fixed behind your torso throughout the rep; do not let your elbows swing forward.",
+    "Stay tall with your chest lifted and core braced to prevent leaning forward.",
+    "Use a moderate weight and control the bottom stretch pause for maximum long-head activation."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

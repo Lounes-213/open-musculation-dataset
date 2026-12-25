@@ -1,0 +1,51 @@
+{
+  "id": "seated-machine-row",
+  "name": "Seated Machine Row",
+  "exercise_type": "compound",
+  "equipment": "machine",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi, rhomboids, and mid-back"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound horizontal pulling exercise performed on a plate-loaded seated row machine with a chest support pad. The fixed lever path and chest support eliminate lower-back strain and momentum, allowing controlled, heavy loading of the mid-back, lats, and rhomboids.",
+  "instructions": [
+    "Adjust the seat height so the handles line up with your mid-to-lower chest when seated.",
+    "Sit upright with your chest pressed firmly against the pad, feet planted solidly on the footplates, and grip the handles with arms fully extended forward (start position).",
+    "Exhale and pull the handles back toward your torso by driving your elbows straight back close to your sides and squeezing your shoulder blades together (end position).",
+    "Pause briefly at the peak contraction while keeping your chest firmly against the pad.",
+    "Inhale and slowly extend your arms forward back to the starting stretch position under control."
+  ],
+  "tips": [
+    "Keep your chest glued to the pad throughout the entire movement; do not lean back to generate momentum.",
+    "Depress your shoulders away from your ears before initiating each pull.",
+    "Use a slow eccentric (return) phase to maximize back muscle tension and stretch."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

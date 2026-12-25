@@ -1,0 +1,43 @@
+{
+  "id": "incline-dumbbell-fly",
+  "name": "Incline Dumbbell Fly",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "upper chest (pectoralis major - clavicular head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head stabilizer)"
+      }
+    ]
+  },
+  "description": "An isolation chest exercise performed on an incline bench (typically 30 to 45 degrees) with dumbbells. Opening the arms in a wide arc shifts emphasis toward the clavicular (upper) chest fibers, creating a deep stretch with minimal triceps involvement.",
+  "instructions": [
+    "Set an adjustable bench to a 30-to-45-degree incline, sit back with a dumbbell in each hand, and plant your feet firmly on the floor.",
+    "Retract your shoulder blades into the bench and hold the dumbbells directly above your upper chest with palms facing each other and a slight bend in your elbows (start position).",
+    "Inhale and slowly lower the dumbbells out to your sides in a wide arc until your upper arms are roughly level with your torso and you feel a deep stretch in your upper chest (end position).",
+    "Pause briefly at the bottom while keeping tension on the chest and shoulders packed back.",
+    "Exhale and squeeze your chest to arc the dumbbells back up to the starting position."
+  ],
+  "tips": [
+    "Keep a slight, fixed bend in your elbows throughout the rep so the movement stays a fly rather than a press.",
+    "Avoid using a bench angle steeper than 45 degrees, which increases anterior deltoid involvement.",
+    "Do not drop the dumbbells excessively far behind your torso to protect your shoulder joints."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

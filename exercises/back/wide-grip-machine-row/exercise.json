@@ -1,0 +1,51 @@
+{
+  "id": "wide-grip-machine-row",
+  "name": "Wide-Grip Machine Row",
+  "exercise_type": "compound",
+  "equipment": "machine",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "rhomboids, middle trapezius, and upper back"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "traps",
+        "part": "upper and lower trapezius"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound horizontal pulling exercise performed on a selectorized chest-supported row machine using the wide overhand handles. The wider grip and flared elbows shift emphasis onto the upper back, rhomboids, middle traps, and rear deltoids while keeping the lower back supported.",
+  "instructions": [
+    "Adjust the seat height so the wide horizontal handles are aligned with your upper chest when seated.",
+    "Sit upright with your chest pressed firmly against the pad, feet braced on the footplates, and grip the wide handles with an overhand (pronated) grip with arms fully extended forward (start position).",
+    "Exhale and pull the handles back by driving your elbows back and out, squeezing your shoulder blades together firmly (end position).",
+    "Pause briefly at peak contraction while keeping your chest glued to the pad.",
+    "Inhale and slowly extend your arms forward back to the starting stretch position under full control."
+  ],
+  "tips": [
+    "Keep your chest pressed solidly against the pad throughout every rep to prevent momentum.",
+    "Avoid shrugging your shoulders up toward your ears as you pull.",
+    "Use a slow, controlled return to let your shoulder blades protract and stretch at the front."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

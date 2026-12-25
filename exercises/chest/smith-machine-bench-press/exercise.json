@@ -1,0 +1,43 @@
+{
+  "id": "smith-machine-bench-press",
+  "name": "Smith Machine Bench Press",
+  "exercise_type": "compound",
+  "equipment": "smith-machine",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "middle chest (pectoralis major - sternocostal head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "triceps",
+        "part": "lateral and medial heads"
+      }
+    ]
+  },
+  "description": "A compound upper-body pressing exercise performed lying flat on a bench inside a Smith machine. The guided vertical bar path increases stability and safety, allowing focused tension on the middle chest along with the front deltoids and triceps.",
+  "instructions": [
+    "Position a flat bench inside the Smith machine so the bar lines up directly over your mid-chest when lowered.",
+    "Lie flat with your feet planted on the floor, retract your shoulder blades into the bench, and grip the bar slightly wider than shoulder-width apart.",
+    "Unrack the bar by rotating the wrists and hold it above your chest with arms extended (start position).",
+    "Inhale and lower the bar slowly under control to your mid-chest while keeping your elbows tucked at roughly a 45-degree angle (end position).",
+    "Pause briefly without bouncing, then exhale and press the bar back up to full arm extension."
+  ],
+  "tips": [
+    "Set the safety stops slightly below chest height so you can safely push close to failure without a spotter.",
+    "Keep your glutes and upper back pressed firmly against the bench throughout the rep.",
+    "Avoid flaring your elbows straight out to 90 degrees to reduce stress on your shoulders."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.png"
+  }
+}

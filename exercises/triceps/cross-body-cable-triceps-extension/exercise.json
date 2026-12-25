@@ -1,0 +1,39 @@
+{
+  "id": "cross-body-cable-triceps-extension",
+  "name": "Cross-Body Cable Triceps Extension",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral and long heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A unilateral triceps isolation exercise performed standing sideways to a high cable pulley. Extending the arm diagonally downward and outward across the body aligns the cable directly with the triceps fibers, providing smooth resistance and strong contraction with minimal elbow stress.",
+  "instructions": [
+    "Set a pulley to the highest position and stand sideways to the cable stack with your working arm on the far side from the pulley.",
+    "Reach across your torso to grip the cable end (no attachment or single handle) with your working hand, rest your free hand on your waist, and keep your elbow pinned to your side bent across your chest (start position).",
+    "Keeping your upper arm stationary, exhale and extend your forearm downward and slightly outward away from your body until your arm is fully straight (end position).",
+    "Pause briefly at full extension and squeeze your triceps hard.",
+    "Inhale and slowly return your hand back across your chest under full control, then complete all reps before switching sides."
+  ],
+  "tips": [
+    "Keep your upper arm locked close to your ribcage throughout the entire rep.",
+    "Stand tall with your core braced and avoid twisting your torso to assist the extension.",
+    "Use a slow, controlled eccentric phase to maintain constant tension across the triceps."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

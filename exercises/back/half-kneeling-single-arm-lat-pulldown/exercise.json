@@ -1,0 +1,51 @@
+{
+  "id": "half-kneeling-single-arm-lat-pulldown",
+  "name": "Half-Kneeling Single-Arm Lat Pulldown",
+  "exercise_type": "compound",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi (lats)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid and teres major"
+      },
+      {
+        "group": "abs",
+        "part": "obliques and rectus abdominis (anti-rotation stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A unilateral vertical pulling exercise performed in a half-kneeling stance facing a high cable pulley with a single D-handle. Working one side at a time aligns the cable directly with the lat fibers, promotes a deep stretch, helps correct strength imbalances, and challenges core stability.",
+  "instructions": [
+    "Attach a D-handle to a high cable pulley and drop into a half-kneeling position facing the machine, with the knee on the working side down and the opposite foot planted in front.",
+    "Brace your core, rest your non-working hand lightly on your front thigh for stability, and extend your working arm straight overhead holding the handle (start position).",
+    "Exhale and pull the handle down by driving your elbow straight toward your hip, naturally rotating your palm inward as you pull (end position).",
+    "Pause briefly at the bottom and squeeze your lat hard without twisting or leaning sideways.",
+    "Inhale and slowly extend your arm back overhead to a full lat stretch, then complete all reps before switching sides."
+  ],
+  "tips": [
+    "Keep your torso upright and square to the cable stack; avoid leaning sideways to pull heavier weight.",
+    "Initiate every rep by depressing your shoulder blade away from your ear before bending your elbow.",
+    "Keep your elbow close to your ribcage throughout the downward pull for maximum lat isolation."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

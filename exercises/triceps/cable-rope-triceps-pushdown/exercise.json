@@ -1,0 +1,39 @@
+{
+  "id": "cable-rope-triceps-pushdown",
+  "name": "Cable Rope Triceps Pushdown",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral, long, and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "An isolation arm exercise performed on a high cable pulley with a braided rope attachment. Separating the rope ends at the bottom allows a slightly longer range of motion and a stronger peak contraction, particularly emphasizing the lateral head of the triceps.",
+  "instructions": [
+    "Attach a braided rope handle to a high cable pulley and grip each end with a neutral grip (palms facing each other).",
+    "Stand upright facing the machine with feet shoulder-width apart, core braced, and elbows pinned close to your sides at roughly 90 degrees (start position).",
+    "Keeping your upper arms stationary, exhale and press the rope downward until your arms are fully extended, pulling the ends slightly apart at the bottom (end position).",
+    "Pause briefly at full extension and squeeze your triceps hard.",
+    "Inhale and slowly return the rope under control back to the 90-degree starting position."
+  ],
+  "tips": [
+    "Keep your elbows locked against your sides; do not let them drift forward or flare out during the press.",
+    "Avoid using momentum or leaning your torso heavily over the rope to move the weight.",
+    "Control the eccentric (upward) phase to maintain constant tension on the triceps."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

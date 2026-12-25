@@ -1,0 +1,43 @@
+{
+  "id": "overhead-cable-triceps-extension",
+  "name": "Overhead Cable Triceps Extension",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "long head (primary emphasis), lateral and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "abs",
+        "part": "rectus abdominis (core stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A standing triceps isolation exercise performed facing away from a low cable pulley with a rope attachment. Elevating the arms overhead places the long head of the triceps in a deep stretched position under constant cable tension for optimal growth.",
+  "instructions": [
+    "Attach a braided rope to a low cable pulley and stand facing away from the machine with your feet shoulder-width apart or in a staggered stance.",
+    "Hold the rope ends behind your head with a neutral grip, brace your core, and keep your upper arms close to your ears with elbows bent (start position).",
+    "Keeping your upper arms stationary, exhale and extend your forearms upward and slightly forward until your arms are fully extended overhead (end position).",
+    "Pause briefly at the top and squeeze your triceps hard.",
+    "Inhale and slowly bend your elbows to lower the rope back behind your head under control for a deep triceps stretch."
+  ],
+  "tips": [
+    "Keep your elbows pointed upward and tucked slightly inward—avoid flaring them out wide.",
+    "Brace your abs and avoid arching your lower back excessively as you press overhead.",
+    "Control the lowering phase to keep continuous tension on the long head of the triceps."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

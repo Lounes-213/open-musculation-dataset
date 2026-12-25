@@ -1,0 +1,39 @@
+{
+  "id": "v-bar-triceps-pushdown",
+  "name": "V-Bar Triceps Pushdown",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral, long, and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "An isolation arm exercise performed on a high cable pulley with a rigid V-bar attachment. The angled grip places the wrists in a comfortable semi-neutral position and allows heavier loading than a rope to build triceps strength and mass.",
+  "instructions": [
+    "Attach a V-bar handle to a high cable pulley and grip each angled side firmly with an overhand, slightly neutral grip.",
+    "Stand upright facing the machine with feet shoulder-width apart, core braced, and elbows pinned close to your sides at roughly 90 degrees (start position).",
+    "Keeping your upper arms stationary, exhale and press the V-bar downward until your arms are fully extended (end position).",
+    "Pause briefly at the bottom and squeeze your triceps hard.",
+    "Inhale and slowly return the V-bar under control back to the 90-degree starting position."
+  ],
+  "tips": [
+    "Keep your elbows locked against your sides; do not let them drift forward or flare out.",
+    "Avoid leaning your body weight over the bar to force it down.",
+    "Keep your wrists straight and neutral throughout the movement."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

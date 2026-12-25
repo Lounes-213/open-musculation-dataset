@@ -1,0 +1,39 @@
+{
+  "id": "seated-dumbbell-curl",
+  "name": "Seated Dumbbell Curl",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (long and short heads)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A seated bilateral arm isolation exercise performed on an upright bench with dumbbells. Sitting against a backrest eliminates leg drive and lower-back swing, enforcing stricter biceps isolation than standing curls.",
+  "instructions": [
+    "Sit upright on a bench with back support, feet planted firmly on the floor, and hold a dumbbell in each hand at your sides with arms extended down (start position).",
+    "Keep your back pressed firmly against the pad and your elbows pinned close to your torso.",
+    "Exhale and curl both dumbbells upward simultaneously toward your shoulders while turning your palms upward (supination) (end position).",
+    "Pause briefly at the top and squeeze your biceps hard.",
+    "Inhale and slowly lower both dumbbells back down under full control to the starting position."
+  ],
+  "tips": [
+    "Keep your upper arms stationary against your sides rather than swinging your elbows forward.",
+    "Avoid leaning back off the pad to lift heavier weights.",
+    "Control the eccentric (lowering) phase to maintain constant tension on the biceps."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

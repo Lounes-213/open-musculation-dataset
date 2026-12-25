@@ -1,0 +1,43 @@
+{
+  "id": "cable-triceps-kickback",
+  "name": "Cable Triceps Kickback",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "long and lateral heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A unilateral triceps isolation exercise performed bent over in front of a low or knee-height cable pulley. Unlike dumbbell kickbacks, the cable delivers constant tension throughout the entire range of motion and peaks smoothly at full arm extension.",
+  "instructions": [
+    "Set a cable pulley to roughly knee or hip height and attach a single D-handle (or grip the cable ball directly).",
+    "Stand facing the machine, hinge forward at the hips with a flat back and slight bend in your knees, rest your free hand on your thigh for support, and raise your working upper arm parallel to your torso with the elbow bent at 90 degrees (start position).",
+    "Keeping your upper arm stationary against your side, exhale and extend your forearm straight back until your arm is fully straight (end position).",
+    "Pause briefly at full extension and squeeze your triceps hard.",
+    "Inhale and slowly bend your elbow back to the 90-degree starting position under control, then repeat on the opposite arm."
+  ],
+  "tips": [
+    "Keep your elbow pinned high and stationary next to your torso; do not drop or swing your upper arm.",
+    "Maintain a flat back and braced core throughout the entire set.",
+    "Use a light-to-moderate weight and focus on a hard squeeze at the back of every rep."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.png"
+  }
+}

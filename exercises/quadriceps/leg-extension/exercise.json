@@ -1,0 +1,34 @@
+{
+  "id": "leg-extension",
+  "name": "Leg Extension",
+  "exercise_type": "isolation",
+  "equipment": "machine",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "quadriceps",
+        "part": "rectus femoris, vastus lateralis, vastus medialis, and vastus intermedius"
+      }
+    ],
+    "secondary": []
+  },
+  "description": "A seated isolation machine exercise that directly targets the quadriceps through knee extension. It allows constant resistance throughout the range of motion and strong peak contraction without placing load on the lower back.",
+  "instructions": [
+    "Adjust the backrest so your knees align with the pivot point of the machine, and position the lower pad just above your ankles on the front of your shins.",
+    "Sit firmly back against the pad, grip the side handles for stability, and keep your knees bent at roughly 90 degrees (start position).",
+    "Exhale and extend your legs forward by contracting your quadriceps until your knees are straight, without aggressively snapping into lockout (end position).",
+    "Pause briefly at the top and squeeze your quadriceps hard.",
+    "Inhale and slowly lower the pad back to the starting position under full control."
+  ],
+  "tips": [
+    "Keep your hips and lower back pressed firmly into the seat throughout the movement.",
+    "Avoid using momentum or kicking the weight up; focus on a smooth, controlled tempo.",
+    "Point your toes slightly upward (dorsiflexion) to help maintain strong quad engagement."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

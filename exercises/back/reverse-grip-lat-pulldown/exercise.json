@@ -1,0 +1,51 @@
+{
+  "id": "reverse-grip-lat-pulldown",
+  "name": "Reverse-Grip Lat Pulldown",
+  "exercise_type": "compound",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi (lower lats)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound vertical pulling exercise performed on a high cable pulley with a shoulder-width underhand (supinated) grip. This grip places the biceps in a stronger mechanical position and promotes a deep stretch and contraction in the lower latissimus dorsi.",
+  "instructions": [
+    "Adjust the thigh pad so your knees sit snugly underneath to stabilize your lower body.",
+    "Grip the lat pulldown bar at roughly shoulder width with an underhand (supinated, palms facing you) grip and sit down with arms fully extended overhead (start position).",
+    "Keep your chest lifted, lean back very slightly, exhale, and pull the bar down toward your upper chest by driving your elbows straight down in front of your torso (end position).",
+    "Pause briefly at the bottom and squeeze your lower lats hard.",
+    "Inhale and slowly extend your arms back overhead under control until you feel a full stretch in your lats."
+  ],
+  "tips": [
+    "Keep your elbows tucked close to your body throughout the pull to maximize lat engagement.",
+    "Avoid leaning excessively far back or swinging to yank the weight down.",
+    "Initiate the movement by depressing your shoulder blades before flexing your elbows."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

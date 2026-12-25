@@ -8,6 +8,9 @@ Thumbs.db
 # Local raw GIF inbox
 gifs/
 
+# Local original image backups
+_backup_exercises_original/
+
 # Python
 __pycache__/
 *.pyc

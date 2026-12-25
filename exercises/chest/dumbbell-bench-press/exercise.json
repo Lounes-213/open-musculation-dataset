@@ -1,0 +1,43 @@
+{
+  "id": "dumbbell-bench-press",
+  "name": "Dumbbell Bench Press",
+  "exercise_type": "compound",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "middle chest (pectoralis major - sternocostal head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "triceps",
+        "part": "lateral and medial heads"
+      }
+    ]
+  },
+  "description": "A compound upper-body pressing exercise performed lying flat on a bench with dumbbells. Compared to the barbell variation, dumbbells allow a greater range of motion, independent arm stabilization, and more natural wrist and shoulder alignment.",
+  "instructions": [
+    "Sit on the edge of a flat bench with a dumbbell resting on each thigh, then lie back carefully while kicking the weights up over your chest.",
+    "Plant your feet firmly on the floor, retract your shoulder blades into the bench, and hold the dumbbells directly above your chest with arms extended and palms facing forward (start position).",
+    "Inhale and lower the dumbbells slowly under control to the sides of your chest until your upper arms reach roughly parallel or slightly below your torso (end position).",
+    "Pause briefly at the bottom while keeping tension on the chest without bouncing.",
+    "Exhale and press the dumbbells back up and slightly inward to full arm extension above your chest."
+  ],
+  "tips": [
+    "Keep your elbows tucked at roughly a 45-degree angle rather than flaring straight out to protect your shoulders.",
+    "Maintain firm contact with your glutes, upper back, and feet throughout the movement.",
+    "Do not clank the dumbbells together at the top; stop just shy of touching to keep constant tension on the pecs."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.png"
+  }
+}

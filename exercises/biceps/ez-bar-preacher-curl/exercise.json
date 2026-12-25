@@ -1,0 +1,39 @@
+{
+  "id": "ez-bar-preacher-curl",
+  "name": "EZ-Bar Preacher Curl",
+  "exercise_type": "isolation",
+  "equipment": "ez-bar",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head emphasis)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A seated arm isolation exercise performed on a preacher bench using a cambered EZ-bar. The angled grip is gentler on the wrists than a straight barbell while the preacher pad locks the upper arms in place to eliminate momentum and isolate the biceps.",
+  "instructions": [
+    "Adjust the preacher bench seat height so your armpits sit comfortably over the top edge of the pad with the backs of your upper arms resting flat against it.",
+    "Grip the inner angled section of the EZ-bar with a semi-supinated (underhand) grip and extend your arms down along the pad with a slight bend at the elbows (start position).",
+    "Exhale and curl the EZ-bar upward toward your shoulders while keeping your triceps and elbows pressed firmly against the pad (end position).",
+    "Pause briefly at the top and squeeze your biceps hard.",
+    "Inhale and slowly lower the bar back down under control until your arms are nearly straight."
+  ],
+  "tips": [
+    "Avoid violently locking out or bouncing your elbows at the bottom to protect the distal biceps tendon.",
+    "Keep your chest and upper arms braced on the pad throughout every rep—do not lean back to swing the bar up.",
+    "Use a controlled lowering phase to keep continuous tension on the biceps."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

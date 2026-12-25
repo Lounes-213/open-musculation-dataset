@@ -1,0 +1,55 @@
+{
+  "id": "wide-grip-seated-cable-row",
+  "name": "Wide-Grip Seated Cable Row",
+  "exercise_type": "compound",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "rhomboids and upper/middle back"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "lower-back",
+        "part": "erector spinae (stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound horizontal pulling exercise performed on a low cable pulley machine with a wide straight or angled bar. Using a wider overhand grip shifts emphasis from the lower lats toward the upper back, rhomboids, middle trapezius, and rear deltoids.",
+  "instructions": [
+    "Attach a wide straight or angled bar to the low cable pulley, sit on the bench, and plant your feet firmly on the footplates with knees slightly bent.",
+    "Grip the bar wider than shoulder-width with an overhand (pronated) grip, sit tall with a neutral spine, and extend your arms forward to stretch your upper back (start position).",
+    "Exhale and pull the bar toward your upper abdomen/lower chest by driving your elbows back and slightly out while squeezing your shoulder blades together hard (end position).",
+    "Pause briefly at peak contraction while keeping your torso upright.",
+    "Inhale and slowly extend your arms forward back to the starting position under full control."
+  ],
+  "tips": [
+    "Avoid leaning far back or swinging with your lower back to generate momentum.",
+    "Keep your shoulders depressed away from your ears throughout the entire movement.",
+    "Focus on retracting your shoulder blades together at the end of every rep to maximize upper-back engagement."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

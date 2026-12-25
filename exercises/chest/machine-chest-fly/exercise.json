@@ -1,0 +1,43 @@
+{
+  "id": "machine-chest-fly",
+  "name": "Machine Chest Fly",
+  "exercise_type": "isolation",
+  "equipment": "machine",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "pectoralis major (sternocostal and clavicular heads)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head stabilizer)"
+      }
+    ]
+  },
+  "description": "A seated isolation machine exercise (also known as the pec deck fly) that targets the chest through horizontal adduction. The fixed machine path provides constant tension across the pectorals from full stretch to peak contraction with minimal stabilizer demand.",
+  "instructions": [
+    "Adjust the seat height so the handles are aligned with the middle of your chest, and set the starting arm position to a comfortable stretch.",
+    "Sit upright with your back and head pressed firmly against the pad, feet flat on the floor, and grip the handles with a slight bend in your elbows (start position).",
+    "Exhale and bring the handles together in a smooth arc in front of your chest by squeezing your pectorals (end position).",
+    "Pause briefly at the peak contraction and squeeze your chest hard without slamming the handles together.",
+    "Inhale and slowly return the handles back to the wide starting position under full control."
+  ],
+  "tips": [
+    "Keep a slight, fixed bend in your elbows throughout the entire movement; do not turn it into a press.",
+    "Keep your shoulder blades retracted and pressed against the backrest to maximize chest engagement.",
+    "Avoid hyperextending your shoulders too far back at the start position to protect the shoulder joints."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

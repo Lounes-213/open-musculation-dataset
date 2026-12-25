@@ -1,0 +1,55 @@
+{
+  "id": "smith-machine-bent-over-row",
+  "name": "Smith Machine Bent-Over Row",
+  "exercise_type": "compound",
+  "equipment": "smith-machine",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi and rhomboids (mid-back)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "lower-back",
+        "part": "erector spinae (isometric stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound horizontal pulling exercise performed on a Smith machine. The fixed vertical track guides the bar path, reducing stabilization demands and allowing controlled, focused tension on the lats, rhomboids, and mid-back.",
+  "instructions": [
+    "Set the Smith machine bar to roughly mid-shin or knee height and stand with your feet shoulder-width apart.",
+    "Hinge forward at the hips with a slight bend in your knees until your torso is roughly 30 to 45 degrees above parallel, grip the bar slightly wider than shoulder-width with an overhand (pronated) grip, unrack it, and hold with arms straight down (start position).",
+    "Brace your core, exhale, and pull the bar straight up toward your lower chest/upper abdomen by driving your elbows back and squeezing your shoulder blades together (end position).",
+    "Pause briefly at the top while keeping your torso angle steady.",
+    "Inhale and slowly lower the bar back down to full arm extension under control."
+  ],
+  "tips": [
+    "Keep your back flat and neck neutral throughout the entire set; never round your lower back.",
+    "Avoid jerking your torso upright to heave the bar up.",
+    "Position your feet so the vertical bar path glides close along your thighs toward your lower abdomen."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

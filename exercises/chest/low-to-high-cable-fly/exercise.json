@@ -1,0 +1,43 @@
+{
+  "id": "low-to-high-cable-fly",
+  "name": "Low-to-High Cable Fly",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "upper chest (pectoralis major - clavicular head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "abs",
+        "part": "rectus abdominis (core stabilizer)"
+      }
+    ]
+  },
+  "description": "A standing cable isolation exercise performed with the pulleys set at the lowest position. Sweeping the handles upward and inward aligns resistance with the upper (clavicular) chest fibers while maintaining constant cable tension throughout the movement.",
+  "instructions": [
+    "Set both pulleys on a cable station to the lowest setting and attach D-handles.",
+    "Stand centered between the stacks in a staggered stance, step forward slightly to create tension, and hold the handles down and slightly behind your torso with palms facing forward and a slight bend in your elbows (start position).",
+    "Exhale and sweep both arms upward and inward in a smooth arc until your hands meet in front of your upper chest or shoulder level (end position).",
+    "Pause briefly at the top and squeeze your upper chest hard.",
+    "Inhale and slowly lower the handles back along the same arc to the starting stretch position under control."
+  ],
+  "tips": [
+    "Keep a slight, fixed bend in your elbows throughout the entire movement; avoid turning it into a front raise or press.",
+    "Brace your core and keep your torso upright so you do not swing backward to lift the weight.",
+    "Lead the movement with your elbows and focus on bringing your upper arms together across your chest."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

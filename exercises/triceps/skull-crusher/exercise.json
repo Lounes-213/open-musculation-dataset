@@ -1,0 +1,39 @@
+{
+  "id": "skull-crusher",
+  "name": "Skull Crusher",
+  "exercise_type": "isolation",
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "long, lateral, and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A lying triceps isolation exercise (also known as the lying barbell triceps extension) performed on a flat bench. Bending solely at the elbows to lower the bar toward the forehead or just behind the head builds strength and mass across all three heads of the triceps.",
+  "instructions": [
+    "Lie flat on a bench with your feet planted firmly on the floor and hold a barbell (or EZ-bar) directly above your chest/shoulders with an overhand grip slightly narrower than shoulder width (start position).",
+    "Keep your upper arms vertical (or angled very slightly backward toward your head) and your elbows tucked in.",
+    "Inhale and slowly bend only at the elbows to lower the bar under full control toward your forehead or just behind the top of your head (end position).",
+    "Pause briefly at the bottom while keeping tension on the triceps.",
+    "Exhale and extend your elbows to press the bar smoothly back up to the starting position."
+  ],
+  "tips": [
+    "Keep your elbows tucked inward and stationary—avoid flaring them wide out to the sides.",
+    "Use a controlled tempo and conservative weight to protect your elbow joints.",
+    "Use a spotter when training close to failure."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

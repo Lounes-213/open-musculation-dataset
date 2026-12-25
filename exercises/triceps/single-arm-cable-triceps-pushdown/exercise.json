@@ -1,0 +1,39 @@
+{
+  "id": "single-arm-cable-triceps-pushdown",
+  "name": "Single-Arm Cable Triceps Pushdown",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral, long, and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A unilateral triceps isolation exercise performed on a high cable pulley holding the cable or a single rope end. Bracing the free hand against the frame stabilizes the torso so each triceps can be trained independently to correct imbalances and achieve a strong peak contraction.",
+  "instructions": [
+    "Set a pulley to the highest position and grip the cable end (or single-arm handle/rope) with a neutral grip.",
+    "Stand facing the machine with a slight forward lean, brace your opposite hand against the upright frame for stability, and pin your working elbow to your side at roughly 90 degrees (start position).",
+    "Keeping your upper arm stationary, exhale and extend your forearm straight downward until your arm is fully straight (end position).",
+    "Pause briefly at full extension and squeeze your triceps hard.",
+    "Inhale and slowly return your forearm back up under control to the 90-degree starting position, then repeat on the opposite arm."
+  ],
+  "tips": [
+    "Keep your working elbow locked against your side; do not let it swing forward or flare out.",
+    "Avoid twisting your torso to push heavier weight.",
+    "Control the eccentric (upward) phase to maintain continuous tension on the triceps."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

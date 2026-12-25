@@ -1,0 +1,55 @@
+{
+  "id": "pull-up",
+  "name": "Pull-Up",
+  "exercise_type": "compound",
+  "equipment": "bodyweight",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi (lats)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid and teres major"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      },
+      {
+        "group": "abs",
+        "part": "rectus abdominis (core stabilizer)"
+      }
+    ]
+  },
+  "description": "A foundational compound bodyweight vertical pulling exercise performed on an overhead bar with a wide overhand grip. It builds upper-body pulling strength, back width, and core stability by targeting the latissimus dorsi, biceps, traps, and rear deltoids.",
+  "instructions": [
+    "Grip the overhead pull-up bar with an overhand (pronated) grip wider than shoulder-width apart.",
+    "Hang from the bar with arms fully extended, shoulders engaged (active hang), core braced, and ankles crossed or knees slightly bent (start position).",
+    "Exhale and pull your chest up toward the bar by driving your elbows down and inward until your chin clears the bar (end position).",
+    "Pause briefly at the top and squeeze your lats and upper back hard.",
+    "Inhale and slowly lower your body back down under full control until your arms are fully extended again."
+  ],
+  "tips": [
+    "Avoid swinging or kipping your legs to generate momentum; keep every rep strict and controlled.",
+    "Initiate the pull by depressing your shoulder blades away from your ears before bending your elbows.",
+    "Aim to pull your upper chest toward the bar rather than jutting your chin forward."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

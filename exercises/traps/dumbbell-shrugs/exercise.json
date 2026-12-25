@@ -1,0 +1,39 @@
+{
+  "id": "dumbbell-shrugs",
+  "name": "Dumbbell Shrugs",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "traps",
+        "part": "upper trapezius"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A standing isolation exercise targeting the upper trapezius muscles. Lifting the shoulders straight upward while holding dumbbells at the sides builds upper-back mass, neck stability, and shoulder girdle strength.",
+  "instructions": [
+    "Stand upright with feet shoulder-width apart, holding a dumbbell in each hand at your sides with palms facing inward (neutral grip).",
+    "Keep your arms straight, core braced, chest lifted, and shoulders relaxed down to stretch the upper traps (start position).",
+    "Exhale and elevate your shoulders straight up toward your ears as high as possible without bending your elbows (end position).",
+    "Pause briefly at the top and squeeze your upper trapezius hard.",
+    "Inhale and slowly lower your shoulders back down to the starting position under full control."
+  ],
+  "tips": [
+    "Move your shoulders strictly straight up and down; avoid rolling them forward or backward, which adds unnecessary joint stress without improving trap activation.",
+    "Keep your head and neck neutral—do not jut your chin forward during the shrug.",
+    "Use straps if your grip fatigues before your traps."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

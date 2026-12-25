@@ -1,0 +1,43 @@
+{
+  "id": "overhead-dumbbell-triceps-extension",
+  "name": "Overhead Dumbbell Triceps Extension",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "long head (primary emphasis), lateral and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "abs",
+        "part": "rectus abdominis (core stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A seated triceps isolation exercise performed holding a single dumbbell with both hands overhead. Extending the arms overhead places the long head of the triceps in a deep stretched position to maximize triceps development and arm mass.",
+  "instructions": [
+    "Sit upright on a flat bench with feet planted firmly on the floor and hold one dumbbell with both hands cupped beneath the top plate.",
+    "Raise the dumbbell overhead, brace your core, and bend your elbows so the dumbbell lowers smoothly behind your head (start position).",
+    "Keeping your upper arms vertical and close to your ears, exhale and extend your elbows to press the dumbbell straight overhead (end position).",
+    "Pause briefly at full extension and squeeze your triceps hard.",
+    "Inhale and slowly bend your elbows to lower the dumbbell back behind your head under full control."
+  ],
+  "tips": [
+    "Keep your elbows tucked slightly inward rather than flaring wide out to the sides.",
+    "Brace your abs and avoid arching your lower back excessively as you press overhead.",
+    "Use a controlled lowering phase to protect your elbows and maximize triceps stretch."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

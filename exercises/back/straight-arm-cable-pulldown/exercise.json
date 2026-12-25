@@ -1,0 +1,47 @@
+{
+  "id": "straight-arm-cable-pulldown",
+  "name": "Straight-Arm Cable Pulldown",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi (lats)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "triceps",
+        "part": "long head (stabilizer)"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid and teres major"
+      },
+      {
+        "group": "abs",
+        "part": "rectus abdominis (core stabilizer)"
+      }
+    ]
+  },
+  "description": "A standing cable isolation exercise performed with a rope attachment on a high pulley. Keeping the arms nearly straight eliminates biceps involvement and isolates the latissimus dorsi through shoulder extension, delivering a deep stretch and strong peak contraction.",
+  "instructions": [
+    "Attach a rope handle to a high cable pulley and grip each end with a neutral grip.",
+    "Step back a couple of feet, hinge at your hips with a flat back and slight bend in your knees, and extend your arms forward and slightly overhead to stretch your lats (start position).",
+    "Keeping a slight, fixed bend in your elbows, exhale and sweep the rope downward in a smooth arc toward your thighs (end position).",
+    "Pause briefly at the bottom and squeeze your lats hard.",
+    "Inhale and slowly allow your arms to rise back up under control to the starting stretch position."
+  ],
+  "tips": [
+    "Keep your elbows at a constant slight bend throughout the rep; do not turn it into a triceps pushdown.",
+    "Keep your torso angle fixed and your core braced so you do not swing up and down to pull the weight.",
+    "Initiate the pull by depressing your shoulder blades and driving your armpits down toward your hips."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

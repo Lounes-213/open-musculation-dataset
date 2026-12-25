@@ -1,0 +1,43 @@
+{
+  "id": "decline-barbell-bench-press",
+  "name": "Decline Barbell Bench Press",
+  "exercise_type": "compound",
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "lower chest (pectoralis major - sternocostal and costal heads)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "triceps",
+        "part": "lateral and medial heads"
+      },
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      }
+    ]
+  },
+  "description": "A compound free-weight pressing exercise performed on a decline bench with a barbell. The downward torso angle shifts emphasis toward the lower fibers of the pectoralis major while reducing anterior deltoid strain compared to flat or incline pressing.",
+  "instructions": [
+    "Secure your legs firmly under the roller pads of a decline bench and lie back carefully with your eyes beneath the barbell.",
+    "Retract your shoulder blades into the bench, grip the bar slightly wider than shoulder-width apart with wrists straight, and keep your glutes and upper back solidly planted.",
+    "Unrack the bar and hold it directly above your lower chest with arms fully extended (start position).",
+    "Inhale and slowly lower the barbell under control to your lower chest, keeping your elbows tucked at roughly a 45-degree angle (end position).",
+    "Pause briefly without bouncing, then exhale and press the bar straight back up to full arm extension."
+  ],
+  "tips": [
+    "Always use a spotter or safety pins when performing decline barbell presses, as unracking and reracking can be awkward.",
+    "Keep your wrists stacked directly over your elbows throughout the entire movement.",
+    "Avoid bouncing the bar off your ribcage or lower chest."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

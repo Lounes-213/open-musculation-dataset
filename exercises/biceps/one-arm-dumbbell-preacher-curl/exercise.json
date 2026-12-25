@@ -1,0 +1,39 @@
+{
+  "id": "one-arm-dumbbell-preacher-curl",
+  "name": "One-Arm Dumbbell Preacher Curl",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head emphasis)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A unilateral arm isolation exercise performed on a preacher bench with a single dumbbell. Resting the upper arm against the angled pad eliminates body momentum and focuses tension directly on each bicep individually to help correct muscle imbalances.",
+  "instructions": [
+    "Sit on the preacher bench and rest the back of your working upper arm flat against the angled pad, tucking your armpit comfortably over the top edge.",
+    "Hold a dumbbell with an underhand (supinated) grip and extend your arm down along the pad while keeping a slight bend at the elbow (start position).",
+    "Exhale and curl the dumbbell upward toward your shoulder while keeping your upper arm and elbow glued to the pad (end position).",
+    "Pause briefly at the top and squeeze your bicep hard.",
+    "Inhale and slowly lower the dumbbell back down under full control, then complete all reps before switching arms."
+  ],
+  "tips": [
+    "Avoid violently locking out your elbow at the bottom to protect your biceps tendon.",
+    "Keep your shoulder square and pressed down rather than leaning sideways to assist the curl.",
+    "Use a moderate weight and control the lowering phase for maximum tension."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

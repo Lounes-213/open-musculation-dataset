@@ -1,0 +1,55 @@
+{
+  "id": "bent-over-dumbbell-row",
+  "name": "Bent-Over Dumbbell Row",
+  "exercise_type": "compound",
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi and rhomboids (mid-back)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "lower-back",
+        "part": "erector spinae (isometric stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound horizontal pulling exercise performed with two dumbbells while hinged forward at the hips. Using dumbbells allows a natural wrist angle, independent arm movement, and a deeper range of motion to build thickness across the lats, rhomboids, and mid-back.",
+  "instructions": [
+    "Stand with feet shoulder-width apart holding a dumbbell in each hand with a neutral or slightly pronated grip.",
+    "Hinge forward at the hips with a slight bend in your knees until your torso is roughly 45 degrees or nearly parallel to the floor, keeping your spine neutral and arms hanging straight down (start position).",
+    "Brace your core, exhale, and pull both dumbbells up toward your hips/lower ribcage by driving your elbows back and squeezing your shoulder blades together (end position).",
+    "Pause briefly at the top without swinging your torso.",
+    "Inhale and slowly lower the dumbbells back down to full arm extension under control."
+  ],
+  "tips": [
+    "Keep your back flat and neck neutral throughout the entire set; never round your lower back.",
+    "Pull through your elbows rather than curling the dumbbells up with your biceps.",
+    "Maintain a steady torso angle and avoid using momentum to lift the weights."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

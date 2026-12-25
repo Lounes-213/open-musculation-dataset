@@ -1,0 +1,43 @@
+{
+  "id": "incline-barbell-bench-press",
+  "name": "Incline Barbell Bench Press",
+  "exercise_type": "compound",
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "upper chest (pectoralis major - clavicular head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "triceps",
+        "part": "lateral and medial heads"
+      }
+    ]
+  },
+  "description": "A compound free-weight pressing exercise performed on an incline bench (typically 30 to 45 degrees) with a barbell. It shifts greater emphasis onto the clavicular (upper) head of the chest while heavily recruiting the front deltoids and triceps.",
+  "instructions": [
+    "Lie back on an incline bench with your eyes directly beneath the barbell and your feet planted firmly on the floor.",
+    "Retract your shoulder blades into the bench, maintain a slight natural arch in your lower back, and grip the bar slightly wider than shoulder-width apart.",
+    "Unrack the bar and hold it steadily above your upper chest with arms fully extended (start position).",
+    "Inhale and lower the barbell under control to your upper chest just below the collarbone, keeping your elbows tucked at roughly a 45-degree angle (end position).",
+    "Pause briefly without bouncing, then exhale and press the bar back up in a slight arc over your shoulders to full arm extension."
+  ],
+  "tips": [
+    "Keep your glutes and upper back glued to the bench throughout the entire lift.",
+    "Avoid setting the bench angle too steep (over 45 degrees), which shifts more load onto the shoulders than the upper chest.",
+    "Use a spotter when working with heavy weights."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ez-bar-spider-curl",
+  "name": "EZ-Bar Spider Curl",
+  "exercise_type": "isolation",
+  "equipment": "ez-bar",
+  "difficulty": "intermediate",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head and peak contraction)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A prone arm isolation exercise performed lying chest-down on an incline bench with a cambered EZ-bar. Hanging the arms straight down in front of the torso eliminates body momentum and puts peak tension on the short head of the biceps at the top of the curl.",
+  "instructions": [
+    "Lie chest-down on an incline bench set to roughly 30 to 45 degrees with your chest supported firmly and your toes braced against the floor.",
+    "Grip the inner angled portion of an EZ-bar with a semi-supinated (underhand) grip and let your arms hang straight down perpendicular to the floor (start position).",
+    "Keeping your upper arms vertical and stationary, exhale and curl the EZ-bar upward toward your forehead/shoulders (end position).",
+    "Pause briefly at the top and squeeze your biceps as hard as possible.",
+    "Inhale and slowly lower the bar back down under full control to the starting position."
+  ],
+  "tips": [
+    "Keep your chest glued to the bench throughout the entire set to eliminate swinging.",
+    "Keep your elbows pointing straight down toward the floor rather than pulling them back toward your hips.",
+    "Focus on a hard squeeze at the top of every repetition, where tension is highest on spider curls."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.png"
+  }
+}

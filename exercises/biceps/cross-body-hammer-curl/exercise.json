@@ -1,0 +1,39 @@
+{
+  "id": "cross-body-hammer-curl",
+  "name": "Cross-Body Hammer Curl",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "brachialis and biceps brachii (long head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist extensors/flexors"
+      }
+    ]
+  },
+  "description": "A standing unilateral arm isolation exercise where the dumbbell is curled diagonally across the torso using a neutral (hammer) grip. This angle strongly targets the brachialis and brachioradialis, helping build overall arm thickness and forearm strength.",
+  "instructions": [
+    "Stand upright with feet shoulder-width apart, holding a dumbbell in each hand at your sides with palms facing inward (neutral grip) (start position).",
+    "Keep your torso tall, core braced, and elbows pinned close to your sides.",
+    "Exhale and curl one dumbbell diagonally upward across your body toward the opposite shoulder while maintaining a neutral thumb-up grip (end position).",
+    "Pause briefly at the top and squeeze your bicep and forearm hard.",
+    "Inhale and slowly lower the dumbbell back down under control to the starting position, then repeat with the opposite arm."
+  ],
+  "tips": [
+    "Keep your shoulders square and avoid twisting your torso to swing the weight up.",
+    "Maintain a strict neutral wrist position throughout the entire movement.",
+    "Keep the working elbow stationary near your ribs rather than letting it drift far forward."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

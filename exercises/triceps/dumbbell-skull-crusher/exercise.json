@@ -1,0 +1,39 @@
+{
+  "id": "dumbbell-skull-crusher",
+  "name": "Dumbbell Skull Crusher",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "long, lateral, and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A lying triceps isolation exercise performed on a flat bench with two dumbbells held in a neutral grip. Compared to a barbell, dumbbells allow a more natural wrist and elbow alignment, independent arm stabilization, and a deeper range of motion alongside the head.",
+  "instructions": [
+    "Lie flat on a bench with your feet planted firmly on the floor and hold a dumbbell in each hand straight above your shoulders with palms facing each other (neutral grip) (start position).",
+    "Keep your upper arms vertical (or angled slightly back) and your elbows tucked in.",
+    "Inhale and slowly bend only at the elbows to lower the dumbbells smoothly beside your temples/ears (end position).",
+    "Pause briefly at the bottom while keeping tension on your triceps.",
+    "Exhale and extend your elbows to press both dumbbells back up to full extension above your shoulders."
+  ],
+  "tips": [
+    "Keep your elbows tucked inward and stationary rather than flaring them out wide.",
+    "Use a controlled lowering phase to protect your elbow joints and avoid bumping your head.",
+    "Maintain neutral wrists throughout the entire movement."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

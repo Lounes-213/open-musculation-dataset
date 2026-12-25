@@ -1,0 +1,43 @@
+{
+  "id": "smith-machine-incline-bench-press",
+  "name": "Smith Machine Incline Bench Press",
+  "exercise_type": "compound",
+  "equipment": "smith-machine",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "upper chest (pectoralis major - clavicular head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "triceps",
+        "part": "lateral and medial heads"
+      }
+    ]
+  },
+  "description": "A compound upper-body pressing exercise performed on an incline bench inside a Smith machine. The fixed vertical bar path provides added stability and safety, allowing focused loading of the clavicular (upper) head of the pectoralis major along with the front deltoids and triceps.",
+  "instructions": [
+    "Position an incline bench (around 30 to 45 degrees) inside the Smith machine so the bar lines up directly over your upper chest when unracked.",
+    "Sit firmly back against the bench with feet planted on the floor, retract your shoulder blades, and grip the bar slightly wider than shoulder-width apart.",
+    "Unrack the bar and hold it directly above your upper chest with arms extended (start position).",
+    "Inhale and lower the bar slowly under control toward your upper chest / just below the collarbone, keeping your elbows angled slightly forward at about 45 degrees (end position).",
+    "Pause briefly at the bottom without bouncing, then exhale and press the bar back up to full arm extension."
+  ],
+  "tips": [
+    "Set the safety stops slightly below your chest level so you can safely train without a spotter.",
+    "Keep your upper back and glutes pressed into the bench throughout the entire movement.",
+    "Avoid locking out aggressively at the top to maintain continuous tension on the upper chest."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.png"
+  }
+}

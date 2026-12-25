@@ -1,0 +1,39 @@
+{
+  "id": "machine-preacher-curl",
+  "name": "Machine Preacher Curl",
+  "exercise_type": "isolation",
+  "equipment": "machine",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (short head emphasis)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A seated arm isolation exercise performed on a preacher curl machine. Bracing the upper arms against the angled pad removes body momentum and delivers constant resistance directly to the biceps throughout the entire range of motion.",
+  "instructions": [
+    "Adjust the seat height so your armpits sit comfortably over the top edge of the angled pad and your elbows align with the machine's pivot point.",
+    "Sit firmly on the seat, rest the backs of your upper arms flat against the pad, and grip the handles with an underhand (supinated) grip with arms extended forward (start position).",
+    "Exhale and curl the bar upward toward your shoulders while keeping your triceps and elbows glued to the pad (end position).",
+    "Pause briefly at the top and squeeze your biceps hard.",
+    "Inhale and slowly lower the bar back down under control until your arms are nearly straight, avoiding a sudden lockout."
+  ],
+  "tips": [
+    "Keep your upper arms pressed solidly against the pad throughout the set; do not lift your elbows to heave the weight.",
+    "Avoid snapping your elbows into full hyperextension at the bottom to protect the biceps tendons.",
+    "Use a slow, controlled lowering phase to maximize tension across the biceps."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.png"
+  }
+}

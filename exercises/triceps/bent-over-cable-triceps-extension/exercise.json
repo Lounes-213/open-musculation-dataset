@@ -1,0 +1,43 @@
+{
+  "id": "bent-over-cable-triceps-extension",
+  "name": "Bent-Over Cable Triceps Extension",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "long head (primary emphasis), lateral and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "abs",
+        "part": "rectus abdominis (core stabilizer)"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist extensors and flexors (stabilizers)"
+      }
+    ]
+  },
+  "description": "A bent-over triceps isolation exercise performed facing away from a high cable pulley with a braided rope attachment. Hinging forward aligns the cable with the upper arms and places the long head of the triceps under constant tension from a deep stretch to full extension.",
+  "instructions": [
+    "Attach a braided rope to a high cable pulley and stand facing away from the machine in a staggered lunge stance for stability.",
+    "Hinge forward at the hips with a flat back, grip the rope ends with a neutral grip, and tuck your upper arms next to your head with elbows bent (start position).",
+    "Keeping your upper arms stationary, exhale and extend your forearms straight forward until your arms are fully extended (end position).",
+    "Pause briefly at full extension and squeeze your triceps hard.",
+    "Inhale and slowly bend your elbows to return the rope back behind your head under control."
+  ],
+  "tips": [
+    "Keep your elbows tucked close to your head and fixed in place—avoid flaring them out.",
+    "Brace your core and keep your torso angle steady throughout the set.",
+    "Control the eccentric (return) phase to maximize stretch on the long head of the triceps."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

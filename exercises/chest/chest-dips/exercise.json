@@ -1,0 +1,43 @@
+{
+  "id": "chest-dips",
+  "name": "Chest Dips",
+  "exercise_type": "compound",
+  "equipment": "bodyweight",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "lower chest (pectoralis major - sternocostal and costal heads)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "triceps",
+        "part": "lateral and long heads"
+      },
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      }
+    ]
+  },
+  "description": "A compound bodyweight pushing exercise performed on parallel dip bars with a forward torso lean. Leaning forward and allowing the elbows to flare slightly shifts emphasis onto the lower chest while also heavily working the triceps and front deltoids.",
+  "instructions": [
+    "Grip the parallel dip bars firmly and hoist yourself up so your arms are straight and supporting your body weight, with knees slightly bent (start position).",
+    "Keep your chest proud, depress your shoulders away from your ears, and lean your torso slightly forward.",
+    "Inhale and slowly lower your body by bending your elbows until your shoulders drop slightly below your elbows or you feel a comfortable stretch in your chest (end position).",
+    "Pause briefly at the bottom while maintaining tension in your pectorals.",
+    "Exhale and press firmly through your palms to drive your body back up to the starting position without aggressively locking out your elbows."
+  ],
+  "tips": [
+    "Maintain a consistent forward lean throughout the movement to keep the focus on your chest rather than shifting all the load to your triceps.",
+    "Avoid dipping too deep if you feel discomfort in the front of your shoulders.",
+    "Keep your core braced and avoid swinging your legs for momentum."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "barbell-shrugs",
+  "name": "Barbell Shrugs",
+  "exercise_type": "isolation",
+  "equipment": "barbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "traps",
+        "part": "upper trapezius"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A heavy standing isolation exercise targeting the upper trapezius muscles. Using a barbell allows heavier loading than dumbbells to build upper-back mass, shoulder girdle stability, and grip strength.",
+  "instructions": [
+    "Stand upright with feet shoulder-width apart and grip a barbell in front of your thighs with an overhand (pronated) grip at shoulder width.",
+    "Keep your arms straight, core braced, chest lifted, and shoulders relaxed downward to stretch the upper traps (start position).",
+    "Exhale and elevate your shoulders straight up toward your ears as high as possible without bending your elbows (end position).",
+    "Pause briefly at the top and squeeze your upper trapezius hard.",
+    "Inhale and slowly lower your shoulders back down to the starting position under full control."
+  ],
+  "tips": [
+    "Lift your shoulders strictly straight up and down; avoid rolling them forward or backward.",
+    "Keep your head and neck neutral throughout the entire movement.",
+    "Avoid bending your elbows or using knee momentum to heave the barbell up."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

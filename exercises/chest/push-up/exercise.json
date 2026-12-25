@@ -1,0 +1,47 @@
+{
+  "id": "push-up",
+  "name": "Push-Up",
+  "exercise_type": "compound",
+  "equipment": "bodyweight",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "pectoralis major (sternocostal and clavicular heads)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "triceps",
+        "part": "lateral and medial heads"
+      },
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "abs",
+        "part": "rectus abdominis (core stabilizer)"
+      }
+    ]
+  },
+  "description": "A classic compound bodyweight pressing exercise that builds upper-body pushing strength and core stability. It primarily targets the chest while recruiting the triceps, anterior deltoids, and abdominal muscles.",
+  "instructions": [
+    "Place your hands firmly on the floor slightly wider than shoulder-width apart, fingers pointing forward.",
+    "Extend your legs straight back with your toes on the floor and brace your core and glutes so your body forms a straight line from head to heels (start position).",
+    "Inhale and slowly bend your elbows to lower your chest toward the floor while keeping your elbows angled back at roughly 45 degrees (end position).",
+    "Pause briefly just above the floor without letting your hips sag or your chest collapse.",
+    "Exhale and push firmly through your palms to drive your body back up to the starting high-plank position."
+  ],
+  "tips": [
+    "Keep your core and glutes squeezed tight throughout the entire rep to prevent your lower back from sagging.",
+    "Avoid flaring your elbows straight out to 90 degrees to protect your shoulders.",
+    "Keep your neck neutral by looking slightly ahead of your hands rather than straight up."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

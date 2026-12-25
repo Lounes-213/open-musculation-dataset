@@ -1,0 +1,43 @@
+{
+  "id": "cable-crossover",
+  "name": "Cable Crossover",
+  "exercise_type": "isolation",
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "chest",
+        "part": "lower and middle chest (pectoralis major - sternocostal head)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      },
+      {
+        "group": "abs",
+        "part": "rectus abdominis (core stabilizer)"
+      }
+    ]
+  },
+  "description": "A standing cable isolation exercise performed with high pulleys that emphasizes the lower and inner portions of the chest. Cables provide continuous resistance throughout the entire arc of motion, delivering a deep stretch at the top and a strong peak contraction at the bottom.",
+  "instructions": [
+    "Set both pulleys to the highest position on a cable crossover station and attach D-handles.",
+    "Stand in the center with one foot slightly forward (or a wide athletic stance), lean your torso slightly forward, and hold the handles out to your sides with a slight bend in your elbows (start position).",
+    "Exhale and pull both handles downward and inward in a wide arc until your hands meet in front of your lower torso or hips (end position).",
+    "Pause briefly at the bottom and squeeze your chest hard.",
+    "Inhale and slowly return your arms along the same wide arc back to the starting stretch position under control."
+  ],
+  "tips": [
+    "Maintain a slight, fixed bend in your elbows throughout the rep so the movement stays a fly rather than a press.",
+    "Keep your torso angle steady and avoid rocking backward or using body momentum to pull the cables down.",
+    "Focus on bringing your elbows toward each other rather than just touching your hands."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.png"
+  }
+}

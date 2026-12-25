@@ -1,0 +1,39 @@
+{
+  "id": "ez-bar-curl",
+  "name": "EZ-Bar Curl",
+  "exercise_type": "isolation",
+  "equipment": "ez-bar",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (long and short heads)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A standing arm isolation exercise performed with a cambered EZ-bar. The angled grip places the wrists in a more natural, joint-friendly position than a straight barbell while allowing heavy, balanced loading of the biceps brachii.",
+  "instructions": [
+    "Stand upright with feet shoulder-width apart and grip the angled curves of the EZ-bar with a semi-supinated (underhand) grip.",
+    "Hold the bar in front of your thighs with your elbows pinned to your sides, chest lifted, and core braced (start position).",
+    "Keeping your upper arms stationary, exhale and curl the EZ-bar upward toward your upper chest/shoulders (end position).",
+    "Pause briefly at the top and squeeze your biceps hard.",
+    "Inhale and slowly lower the bar back down under full control to the starting position."
+  ],
+  "tips": [
+    "Keep your elbows locked close to your sides; avoid swinging them forward to heave the weight.",
+    "Avoid leaning back with your lower back to generate momentum.",
+    "Use a slow, controlled lowering phase to keep continuous tension on the biceps."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

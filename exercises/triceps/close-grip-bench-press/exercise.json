@@ -1,0 +1,43 @@
+{
+  "id": "close-grip-bench-press",
+  "name": "Close-Grip Bench Press",
+  "exercise_type": "compound",
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral, medial, and long heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "chest",
+        "part": "pectoralis major (sternocostal head)"
+      },
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      }
+    ]
+  },
+  "description": "A heavy compound upper-body pressing exercise performed lying flat on a bench with a narrower-than-usual grip on the barbell. Keeping the elbows tucked close to the sides shifts the majority of the pressing load onto the triceps while recruiting the chest and front deltoids.",
+  "instructions": [
+    "Lie flat on a bench with your eyes under the barbell, feet planted firmly on the floor, and shoulder blades retracted into the bench.",
+    "Grip the barbell slightly inside or at shoulder-width apart (do not place your hands touching), unrack it, and hold it steadily above your chest with arms extended (start position).",
+    "Inhale and slowly lower the bar under control to your lower chest while keeping your elbows tucked tightly against your sides (end position).",
+    "Pause briefly at the chest without bouncing.",
+    "Exhale and drive the barbell straight back up to full arm extension by flexing your triceps."
+  ],
+  "tips": [
+    "Keep your grip comfortable at roughly shoulder width—gripping too narrowly adds unnecessary wrist strain without improving triceps activation.",
+    "Keep your elbows tucked close to your ribcage rather than flaring out to the sides.",
+    "Use a spotter or safety pins when lifting heavy weights."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

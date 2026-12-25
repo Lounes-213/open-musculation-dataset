@@ -1,0 +1,51 @@
+{
+  "id": "chest-supported-t-bar-row",
+  "name": "Chest-Supported T-Bar Row",
+  "exercise_type": "compound",
+  "equipment": "machine",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi, rhomboids, and mid-back"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A compound horizontal pulling exercise performed on a plate-loaded chest-supported T-bar row machine. Lying against the pad removes lower-back fatigue and momentum, allowing heavy, strict isolation of the mid-back, lats, rhomboids, and rear deltoids.",
+  "instructions": [
+    "Plant your feet firmly on the footplates and lie face down with your chest pressed solidly against the angled pad.",
+    "Grip the handles with an overhand or neutral grip and let your arms extend fully downward to stretch your upper back and lats (start position).",
+    "Exhale and pull the handles up toward your torso by driving your elbows back and squeezing your shoulder blades together hard (end position).",
+    "Pause briefly at the top while keeping your chest glued to the pad.",
+    "Inhale and slowly lower the weight back down to full arm extension under control."
+  ],
+  "tips": [
+    "Keep your chest pressed firmly against the pad throughout every rep; avoid lifting your torso to heave the weight.",
+    "Use the wide overhand grip to emphasize the upper back and rear delts, or the narrow neutral grip to emphasize the lats.",
+    "Control the lowering phase to get a full protraction and stretch of the shoulder blades at the bottom."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

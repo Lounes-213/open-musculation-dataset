@@ -1,0 +1,43 @@
+{
+  "id": "seated-dip-machine",
+  "name": "Seated Dip Machine",
+  "exercise_type": "compound",
+  "equipment": "machine",
+  "difficulty": "beginner",
+  "force": "push",
+  "muscles": {
+    "primary": [
+      {
+        "group": "triceps",
+        "part": "lateral, long, and medial heads"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "chest",
+        "part": "pectoralis major (lower chest)"
+      },
+      {
+        "group": "shoulders",
+        "part": "anterior deltoid (front delt)"
+      }
+    ]
+  },
+  "description": "A compound pushing exercise performed on a plate-loaded seated dip machine. Securing the torso against the seat removes bodyweight stabilization demands, allowing controlled, heavy overload on the triceps along with the lower chest and front deltoids.",
+  "instructions": [
+    "Adjust the seat height so you can comfortably grip the handles with your elbows bent at roughly 90 degrees and shoulders relaxed down.",
+    "Sit firmly with your torso pressed against the pad, feet planted solidly on the floor, and grip the handles securely (start position).",
+    "Exhale and press the handles straight down by extending your elbows until your arms are nearly straight (end position).",
+    "Pause briefly at the bottom and squeeze your triceps hard.",
+    "Inhale and slowly allow the handles to rise back up under control to the 90-degree starting position."
+  ],
+  "tips": [
+    "Keep your shoulders depressed away from your ears throughout the entire rep—do not let the handles shrug your shoulders up.",
+    "Keep your elbows tucked close to your torso to maximize triceps emphasis.",
+    "Avoid bouncing at the top of the movement to protect your shoulder joints."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}

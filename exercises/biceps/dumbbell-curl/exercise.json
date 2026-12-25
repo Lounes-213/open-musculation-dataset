@@ -1,0 +1,39 @@
+{
+  "id": "dumbbell-curl",
+  "name": "Dumbbell Curl",
+  "exercise_type": "isolation",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "biceps",
+        "part": "biceps brachii (long and short heads)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "forearms",
+        "part": "brachioradialis and wrist flexors"
+      }
+    ]
+  },
+  "description": "A classic bilateral arm isolation exercise performed standing with a dumbbell in each hand. Curling both arms together with palms turned upward directly targets the biceps brachii while building grip and forearm stability.",
+  "instructions": [
+    "Stand upright with feet shoulder-width apart, holding a dumbbell in each hand at your sides with arms fully extended and palms facing forward or slightly inward (start position).",
+    "Keep your elbows pinned close to your torso and brace your core.",
+    "Exhale and curl both dumbbells upward simultaneously toward your shoulders while keeping your palms turned upward (end position).",
+    "Pause briefly at the top and squeeze your biceps hard.",
+    "Inhale and slowly lower both dumbbells back down under full control to the starting position."
+  ],
+  "tips": [
+    "Keep your upper arms stationary and avoid letting your elbows drift forward.",
+    "Avoid leaning back or using hip momentum to lift the weights.",
+    "Control the lowering (eccentric) phase to keep constant tension on the biceps."
+  ],
+  "media": {
+    "start_image": "media/start.png",
+    "end_image": "media/end.png"
+  }
+}

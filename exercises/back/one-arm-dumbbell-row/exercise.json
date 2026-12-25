@@ -1,0 +1,51 @@
+{
+  "id": "one-arm-dumbbell-row",
+  "name": "One-Arm Dumbbell Row",
+  "exercise_type": "compound",
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "force": "pull",
+  "muscles": {
+    "primary": [
+      {
+        "group": "back",
+        "part": "latissimus dorsi and rhomboids (mid-back)"
+      }
+    ],
+    "secondary": [
+      {
+        "group": "traps",
+        "part": "middle and lower trapezius"
+      },
+      {
+        "group": "shoulders",
+        "part": "posterior deltoid (rear delt)"
+      },
+      {
+        "group": "biceps",
+        "part": "biceps brachii"
+      },
+      {
+        "group": "forearms",
+        "part": "wrist flexors (grip)"
+      }
+    ]
+  },
+  "description": "A unilateral compound horizontal pulling exercise performed with one knee and hand braced on a flat bench. Supporting the body allows heavy, focused loading on each side of the back independently, helping correct muscle imbalances and build lat thickness.",
+  "instructions": [
+    "Place one knee and the same-side hand firmly on a flat bench, keeping your back flat and parallel to the floor and your opposite foot planted solidly on the ground.",
+    "Hold a dumbbell in your free hand with a neutral grip (palm facing your torso) and let your arm hang straight down to stretch your lat (start position).",
+    "Exhale and pull the dumbbell up toward your hip/lower ribcage by driving your elbow back and squeezing your shoulder blade toward your spine (end position).",
+    "Pause briefly at the top without twisting your torso.",
+    "Inhale and slowly lower the dumbbell back down to full arm extension under control, then repeat on the opposite side."
+  ],
+  "tips": [
+    "Avoid rotating your torso open to heave the weight up; keep your shoulders and hips square to the floor.",
+    "Think about pulling your elbow back toward your hip pocket rather than straight up with your bicep.",
+    "Keep your neck neutral by looking down slightly ahead of the bench."
+  ],
+  "media": {
+    "start_image": "media/start.jpg",
+    "end_image": "media/end.jpg"
+  }
+}
